@@ -1,0 +1,9 @@
+say Пожалуйста: лиса уютно устроилась в кресле с книгой.
+draw лиса читает книгу
+use armchair 0 0 -10 170
+use fox sit read scarf on armchair 0 -55 15 150 accent
+move nod 3 4
+use lamp -135 0 -30 210
+use table 122 0 10 80
+use cup on table 0 0 0 30
+flow steam white 122 82 10 116 100 10 126 120 10

@@ -1,0 +1,261 @@
+{
+ "app": "sublime",
+ "name": "Sublime Text",
+ "exes": [
+  "sublime_text.exe"
+ ],
+ "aliases": [
+  "sublime",
+  "саблайм",
+  "сублайм",
+  "sublime text"
+ ],
+ "palette": "ctrl+shift+p",
+ "source": "основная раскладка Windows; не сверена с официальной таблицей",
+ "commands": [
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохранить",
+    "сохрани файл",
+    "сохрани документ",
+    "save",
+    "save file"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find",
+   "phrases": [
+    "поиск",
+    "открой поиск",
+    "поиск в файле",
+    "find in file",
+    "find"
+   ],
+   "steps": [
+    "key:ctrl+f"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "replace",
+   "phrases": [
+    "замени",
+    "открой замену",
+    "найди и замени",
+    "replace"
+   ],
+   "steps": [
+    "key:ctrl+h"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find_in_files",
+   "phrases": [
+    "поиск по проекту",
+    "найди во всех файлах",
+    "find in files"
+   ],
+   "steps": [
+    "key:ctrl+shift+f"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "go_line",
+   "phrases": [
+    "перейди на строку",
+    "перейти на строку",
+    "иди на строку",
+    "go to line"
+   ],
+   "steps": [
+    "key:ctrl+g",
+    "wait:80",
+    "type:{arg}",
+    "key:enter"
+   ],
+   "arg": "number",
+   "unverified": true
+  },
+  {
+   "id": "command_palette",
+   "phrases": [
+    "палитра команд",
+    "открой палитру команд",
+    "command palette"
+   ],
+   "steps": [
+    "key:ctrl+shift+p"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "quick_open",
+   "phrases": [
+    "быстро открой файл",
+    "найди файл в проекте",
+    "quick open",
+    "go to file"
+   ],
+   "steps": [
+    "key:ctrl+p"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "comment_line",
+   "phrases": [
+    "закомментируй",
+    "закомментируй строку",
+    "раскомментируй",
+    "comment line",
+    "toggle comment"
+   ],
+   "steps": [
+    "key:ctrl+slash"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "toggle_sidebar",
+   "phrases": [
+    "боковая панель",
+    "скрой боковую панель",
+    "покажи боковую панель",
+    "toggle sidebar"
+   ],
+   "steps": [
+    "key:ctrl+k ctrl+b"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "split_editor",
+   "phrases": [
+    "раздели редактор",
+    "раздели окно редактора",
+    "split editor"
+   ],
+   "steps": [
+    "key:alt+shift+2"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "new_file",
+   "phrases": [
+    "новый файл",
+    "создай файл",
+    "new file"
+   ],
+   "steps": [
+    "key:ctrl+n"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "open_file",
+   "phrases": [
+    "открой файл",
+    "открыть файл",
+    "open file"
+   ],
+   "steps": [
+    "key:ctrl+o"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "close_tab",
+   "phrases": [
+    "закрой файл",
+    "закрой текущий файл",
+    "close file"
+   ],
+   "steps": [
+    "key:ctrl+w"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "go_definition",
+   "phrases": [
+    "перейди к определению",
+    "к определению",
+    "go to definition"
+   ],
+   "steps": [
+    "key:f12"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "duplicate_line",
+   "phrases": [
+    "дублируй строку",
+    "продублируй строку",
+    "duplicate line"
+   ],
+   "steps": [
+    "key:ctrl+shift+d"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "delete_line",
+   "phrases": [
+    "удали строку",
+    "delete line"
+   ],
+   "steps": [
+    "key:ctrl+shift+k"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+y"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  }
+ ]
+}

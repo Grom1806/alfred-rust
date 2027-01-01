@@ -1,0 +1,48 @@
+# Личные разделы любого сайта: учётная запись, заказы, медицинская карта, переписка, управление.
+# Часть адреса целиком (`/meine/`, `/orders`) или одно из двух её слов (`order-history`).
+?account
+?accounts
+?konto
+?kundenkonto
+?profile
+?profil
+?lk
+?cabinet
+?kabinet
+?order
+?orders
+?bestellung
+?bestellungen
+?zakaz
+?zakazy
+?invoice
+?invoices
+?rechnungen
+?checkout
+?warenkorb
+?korzina
+?cart
+?basket
++messages
++nachrichten
++inbox
+?settings
+?einstellungen
+?dashboard
+?admin
+?patient
+?patients
+?patienten
+?befunde
+?billing
+?кабинет
+?заказы
+?профиль
+?аккаунт
+# `?` впереди: мозг видит раздел по прямой просьбе о нём.
+# Со знаком `=` только часть адреса целиком: рядом с другим словом они обычные (`my-trip`).
+?=my
+?=me
+?=mein
+?=meine
+?=meins

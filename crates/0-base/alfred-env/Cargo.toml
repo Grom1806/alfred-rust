@@ -1,0 +1,11 @@
+[package]
+name = "alfred-env"
+description = "Окружение дочерних процессов: секреты Альфреда и ключи API не передаются дальше (одно место на весь проект)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

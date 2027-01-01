@@ -1,0 +1,199 @@
+{
+ "app": "browser",
+ "name": "Браузер",
+ "exes": [
+  "chrome.exe",
+  "msedge.exe",
+  "brave.exe",
+  "vivaldi.exe",
+  "opera.exe"
+ ],
+ "aliases": [
+  "браузер",
+  "браузере"
+ ],
+ "extends": "generic",
+ "source": "общие сочетания Chrome, Edge и Firefox",
+ "commands": [
+  {
+   "id": "reload",
+   "phrases": [
+    "обнови страницу",
+    "перезагрузи страницу",
+    "обновить страницу",
+    "reload page"
+   ],
+   "steps": [
+    "key:f5"
+   ],
+   "unverified": true,
+   "owner_only": true
+  },
+  {
+   "id": "bookmark",
+   "phrases": [
+    "добавь страницу в закладки",
+    "добавь в закладки",
+    "сохрани страницу в закладки",
+    "bookmark page"
+   ],
+   "steps": [
+    "key:ctrl+d"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "forward",
+   "phrases": [
+    "страница вперед",
+    "вперед по истории",
+    "go forward"
+   ],
+   "steps": [
+    "key:alt+right"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "zoom_in",
+   "phrases": [
+    "увеличь страницу",
+    "увеличь масштаб страницы",
+    "увеличь масштаб",
+    "масштаб побольше",
+    "сделай масштаб больше",
+    "сделай масштаб побольше",
+    "сделай страницу больше",
+    "сделай страницу побольше",
+    "zoom in"
+   ],
+   "steps": [
+    "key:ctrl+equal"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "zoom_out",
+   "phrases": [
+    "уменьши страницу",
+    "уменьши масштаб страницы",
+    "уменьши масштаб",
+    "масштаб поменьше",
+    "сделай масштаб меньше",
+    "сделай масштаб поменьше",
+    "сделай страницу меньше",
+    "сделай страницу поменьше",
+    "zoom out"
+   ],
+   "steps": [
+    "key:ctrl+minus"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "zoom_reset",
+   "phrases": [
+    "верни масштаб страницы",
+    "обычный масштаб страницы",
+    "верни обычный масштаб",
+    "верни масштаб",
+    "обычный масштаб",
+    "сделай обычный масштаб",
+    "масштаб сто процентов",
+    "reset zoom"
+   ],
+   "steps": [
+    "key:ctrl+0"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "reopen_tab",
+   "phrases": [
+    "верни закрытую вкладку",
+    "открой закрытую вкладку",
+    "верни вкладку",
+    "верни последнюю вкладку",
+    "reopen tab"
+   ],
+   "steps": [
+    "key:ctrl+shift+t"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "new_tab",
+   "phrases": [
+    "new tab"
+   ],
+   "steps": [
+    "key:ctrl+t"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "new_window",
+   "phrases": [
+    "открой новое окно",
+    "новое окно",
+    "new window"
+   ],
+   "steps": [
+    "key:ctrl+n"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "incognito",
+   "phrases": [
+    "открой инкогнито",
+    "режим инкогнито",
+    "incognito window"
+   ],
+   "steps": [
+    "key:ctrl+shift+n"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "copy_address",
+   "phrases": [
+    "скопируй адрес страницы",
+    "скопируй ссылку на страницу",
+    "скопируй адрес сайта",
+    "copy page address"
+   ],
+   "steps": [
+    "key:ctrl+l",
+    "key:ctrl+c",
+    "key:escape",
+    "key:escape"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "downloads",
+   "phrases": [
+    "открой загрузки браузера",
+    "покажи загрузки в браузере",
+    "show downloads"
+   ],
+   "steps": [
+    "key:ctrl+j"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "fullscreen",
+   "phrases": [
+    "страница на весь экран",
+    "полноэкранный режим браузера",
+    "full screen"
+   ],
+   "steps": [
+    "key:f11"
+   ],
+   "unverified": true
+  }
+ ]
+}

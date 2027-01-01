@@ -1,0 +1,25 @@
+open word
+focus word
+! winword
+cmd new_file
+! new winword
+type Quarterly report
+press ~heading1
+key end
+key enter
+press ~insert > ~table > ~insert_table
+set ~columns = 3
+set ~rows = 3
+press ~ok
+! winword
+type Region
+key tab
+type Plan
+key tab
+type Fact
+key tab
+type North
+! winword
+press ~table_layout
+set ~column_width = 4
+read ~column_width

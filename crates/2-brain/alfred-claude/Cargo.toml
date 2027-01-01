@@ -1,0 +1,18 @@
+[package]
+name = "alfred-claude"
+description = "Мозг: провайдер Claude Code CLI в потоковом JSON (подписка хозяина). Один тёплый процесс на все ходы."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-env.workspace = true
+base64 = "0.23"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

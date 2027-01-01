@@ -1,0 +1,119 @@
+{
+ "app": "generic",
+ "name": "Любая программа",
+ "exes": [],
+ "aliases": [],
+ "source": "универсальные сочетания Windows; не сверены с таблицей конкретной программы",
+ "commands": [
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохранить",
+    "сохрани файл",
+    "сохрани документ",
+    "save",
+    "save file"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "menu": "Save",
+   "unverified": true
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ],
+   "menu": "Undo",
+   "unverified": true
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+y"
+   ],
+   "menu": "Redo",
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "copy",
+   "phrases": [
+    "скопируй",
+    "скопируй это",
+    "скопируй выделенное",
+    "копируй",
+    "копируй это",
+    "копировать",
+    "copy"
+   ],
+   "steps": [
+    "key:ctrl+c"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "paste",
+   "phrases": [
+    "вставь",
+    "вставить",
+    "paste"
+   ],
+   "steps": [
+    "key:ctrl+v"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "cut",
+   "phrases": [
+    "вырежи",
+    "вырезать",
+    "cut"
+   ],
+   "steps": [
+    "key:ctrl+x"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find",
+   "phrases": [
+    "поиск",
+    "открой поиск",
+    "поиск в файле",
+    "find in file",
+    "find"
+   ],
+   "steps": [
+    "key:ctrl+f"
+   ],
+   "menu": "Find",
+   "unverified": true
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "app": "premiere",
+ "name": "Premiere Pro",
+ "exes": [
+  "adobe premiere pro.exe"
+ ],
+ "aliases": [
+  "premiere",
+  "премьер",
+  "премьере",
+  "премьер про",
+  "premiere pro",
+  "adobe premiere"
+ ],
+ "source": "https://helpx.adobe.com/premiere-pro/using/default-keyboard-shortcuts.html (на странице только часть клавиш)",
+ "commands": [
+  {
+   "id": "play_pause",
+   "phrases": [
+    "пауза",
+    "играй",
+    "воспроизведи",
+    "останови",
+    "включи воспроизведение",
+    "play",
+    "pause",
+    "play pause"
+   ],
+   "steps": [
+    "key:space"
+   ]
+  },
+  {
+   "id": "shuttle_back",
+   "phrases": [
+    "назад в перемотке",
+    "перемотка назад",
+    "shuttle back"
+   ],
+   "steps": [
+    "key:j"
+   ]
+  },
+  {
+   "id": "shuttle_stop",
+   "phrases": [
+    "стоп перемотки",
+    "shuttle stop"
+   ],
+   "steps": [
+    "key:k"
+   ]
+  },
+  {
+   "id": "shuttle_forward",
+   "phrases": [
+    "вперёд в перемотке",
+    "перемотка вперёд",
+    "shuttle forward"
+   ],
+   "steps": [
+    "key:l"
+   ]
+  },
+  {
+   "id": "next_edit",
+   "phrases": [
+    "следующий разрез",
+    "следующая склейка",
+    "next edit"
+   ],
+   "steps": [
+    "key:down"
+   ]
+  },
+  {
+   "id": "prev_edit",
+   "phrases": [
+    "предыдущий разрез",
+    "предыдущая склейка",
+    "previous edit"
+   ],
+   "steps": [
+    "key:up"
+   ]
+  },
+  {
+   "id": "ripple_delete",
+   "phrases": [
+    "удали со сдвигом",
+    "удали и сдвинь",
+    "ripple delete"
+   ],
+   "steps": [
+    "key:alt+backspace"
+   ]
+  },
+  {
+   "id": "fullscreen_preview",
+   "phrases": [
+    "полный экран просмотра",
+    "fullscreen preview"
+   ],
+   "steps": [
+    "key:ctrl+backtick"
+   ]
+  },
+  {
+   "id": "cut_here",
+   "phrases": [
+    "разрежь здесь",
+    "разрежь",
+    "разрежь тут",
+    "режь здесь",
+    "разрез здесь",
+    "cut here",
+    "split here",
+    "split clip"
+   ],
+   "steps": [
+    "key:ctrl+k"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+shift+z"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохрани проект",
+    "сохранить",
+    "save",
+    "save project"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "menu": "Save",
+   "unverified": true
+  },
+  {
+   "id": "import_media",
+   "phrases": [
+    "импортируй медиа",
+    "импорт файлов",
+    "добавь файлы",
+    "import media"
+   ],
+   "steps": [
+    "key:ctrl+i"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "export_dialog",
+   "phrases": [
+    "открой экспорт",
+    "открой рендер",
+    "экспорт",
+    "экспортировать",
+    "export",
+    "open export"
+   ],
+   "steps": [
+    "key:ctrl+m"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "zoom_in",
+   "phrases": [
+    "приблизь таймлайн",
+    "увеличь таймлайн",
+    "zoom in"
+   ],
+   "steps": [
+    "key:equal"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "zoom_out",
+   "phrases": [
+    "отдали таймлайн",
+    "уменьши таймлайн",
+    "zoom out"
+   ],
+   "steps": [
+    "key:minus"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "zoom_fit",
+   "phrases": [
+    "покажи весь таймлайн",
+    "весь таймлайн",
+    "zoom to fit"
+   ],
+   "steps": [
+    "key:backslash"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "mark_in",
+   "phrases": [
+    "начало",
+    "отметь начало",
+    "mark in"
+   ],
+   "steps": [
+    "key:i"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "mark_out",
+   "phrases": [
+    "конец",
+    "отметь конец",
+    "mark out"
+   ],
+   "steps": [
+    "key:o"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "add_marker",
+   "phrases": [
+    "поставь маркер",
+    "маркер",
+    "add marker"
+   ],
+   "steps": [
+    "key:m"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "snapping",
+   "phrases": [
+    "привязка",
+    "переключи привязку",
+    "snapping"
+   ],
+   "steps": [
+    "key:s"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "razor_tool",
+   "phrases": [
+    "инструмент лезвие",
+    "бритва",
+    "razor tool"
+   ],
+   "steps": [
+    "key:c"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "selection_tool",
+   "phrases": [
+    "инструмент выделения",
+    "стрелка",
+    "selection tool"
+   ],
+   "steps": [
+    "key:v"
+   ],
+   "unverified": true
+  }
+ ]
+}

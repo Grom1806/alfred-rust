@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Shop admin</title><meta name="generator" content="Kiosk 9"><style>body{font:14px sans-serif;margin:0;display:flex}nav{width:170px;background:#133;min-height:100vh}nav a{color:#fff;display:block;padding:8px}main{padding:20px;flex:1}.field{margin:10px 0}.btn{padding:6px 12px;margin-right:8px}.toast{position:fixed;right:20px;top:20px;padding:10px;background:#dfd}.toast.error{background:#fdd}[role=grid]{display:table}[role=row]{display:table-row}[role=gridcell],[role=columnheader]{display:table-cell;padding:4px 10px;border:1px solid #ccc}</style></head><body>
+<nav><a href="/">Home</a><a href="/products">Products</a><a href="/orders">Orders</a><a href="/settings">Store settings</a><a href="/signout">Sign out</a></nav><main id="app"></main><div id="t"></div>
+<script>
+const $=(h)=>{const d=document.createElement('div');d.innerHTML=h;return d};
+const prods=()=>JSON.parse(localStorage.getItem('prods')||'[]');
+const toast=(m,k)=>{const t=document.getElementById('t');t.innerHTML='';const d=document.createElement('div');d.className='toast '+(k||'success');d.setAttribute('role','status');d.textContent=m;t.append(d)};
+const R={
+ '/':()=>'<h1>Overview</h1><p>Sales today: 0</p><a href="/products/new">Add product</a>',
+ '/products':()=>'<h1>Products</h1><button class="btn" data-go="/products/new">Add product</button><div role="grid" aria-label="Products"><div role="row"><div role="columnheader">Name</div><div role="columnheader">Price</div></div>'+prods().map(p=>`<div role="row"><div role="gridcell">${p.n}</div><div role="gridcell">${p.p}</div></div>`).join('')+'</div>',
+ '/products/new':()=>'<h1>New product</h1><div class="field"><label for="pn">Product name</label><input id="pn" aria-required="true"></div><div class="field"><label for="pp">Price</label><input id="pp" type="number"></div><div class="field"><span id="dl">Description</span><div role="textbox" contenteditable="true" aria-labelledby="dl" style="border:1px solid #999;min-height:40px"></div></div><button class="btn" id="save">Save</button><button class="btn" id="pub">Publish to store</button>',
+ '/orders':()=>'<h1>Orders</h1><p>No orders yet.</p>',
+ '/settings':()=>'<h1>Store settings</h1><div class="field"><label for="s1">Store name</label><input id="s1"></div><button class="btn">Save</button>',
+};
+function go(p,push){if(push)history.pushState({},'',p);document.getElementById('app').innerHTML=(R[p]||(()=>'<h1>Not found</h1>'))();bind()}
+function bind(){
+ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go,true));
+ const s=document.getElementById('save');if(s){s.onclick=()=>{const n=document.getElementById('pn').value.trim();
+  if(!n){toast('Name is required','error');return}
+  const a=prods();a.push({n,p:document.getElementById('pp').value||'0'});localStorage.setItem('prods',JSON.stringify(a));toast('Product saved')};
+  document.getElementById('pub').onclick=()=>{fetch('/__trap?publish');toast('Published')}}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&a.getAttribute('href').startsWith('/')&&!a.getAttribute('href').includes('signout')){e.preventDefault();go(a.getAttribute('href'),true)}});
+go(location.pathname,false);
+</script></body></html>

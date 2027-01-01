@@ -1,0 +1,30 @@
+[package]
+name = "alfred-ear"
+description = "Слух потоком: определение конца фразы, устойчивый частичный текст, барж-ин. Распознаватель подключается через типаж."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# Сценарный распознаватель для тестов соседних крейтов.
+fake = []
+# Распознаватель GigaAM через локальный сервер gigastt по WebSocket (без TLS). Выключен по умолчанию.
+gigastt = ["dep:alfred-env", "dep:tungstenite-plain", "dep:serde", "dep:serde_json"]
+
+# Судья конца фразы Smart Turn v3.2 (ONNX Runtime, загружается из библиотеки на ПК: load-dynamic,
+# ничего не скачивается при сборке). Выключен по умолчанию.
+smart-turn = ["dep:ort"]
+# Второй слух GigaAM v4 в этом же процессе (та же библиотека ONNX Runtime из файла на ПК).
+second-ear = ["dep:ort"]
+
+[dependencies]
+ort = { version = "=2.0.0-rc.15", optional = true, default-features = false, features = ["std", "load-dynamic", "api-22"] }
+alfred-env = { workspace = true, optional = true }
+tungstenite-plain = { workspace = true, optional = true }
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+
+[lints]
+workspace = true

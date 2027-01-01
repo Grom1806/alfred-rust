@@ -1,0 +1,17 @@
+[package]
+name = "alfred-app-commands"
+description = "Пакеты программ: именованные команды редакторов кода, видеоредакторов и офиса как данные (JSON), а не код под каждую программу."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

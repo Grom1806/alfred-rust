@@ -1,0 +1,36 @@
+[package]
+name = "alfred-run"
+description = "Живой голосовой цикл: звук → слух → ход → речь, с перебиванием и одним токеном отмены."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-desktop.workspace = true
+alfred-ear.workspace = true
+alfred-fuzzy.workspace = true
+alfred-memory.workspace = true
+alfred-turn.workspace = true
+alfred-voice.workspace = true
+alfred-voice-records.workspace = true
+alfred-claude = { workspace = true, optional = true }
+alfred-brains = { workspace = true, optional = true }
+alfred-intent = { workspace = true, optional = true }
+alfred-plan = { workspace = true, optional = true }
+
+[dev-dependencies]
+alfred-plan.workspace = true
+alfred-ear = { workspace = true, features = ["fake"] }
+alfred-pocket.workspace = true
+alfred-voice = { workspace = true, features = ["fake"] }
+
+[features]
+default = ["brain"]
+# Мозг (тёплый CLI) и спекуляция по частичной фразе.
+brain = ["alfred-turn/brain", "dep:alfred-claude", "dep:alfred-brains", "dep:alfred-intent", "dep:alfred-plan"]
+
+[lints]
+workspace = true

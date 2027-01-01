@@ -1,0 +1,94 @@
+[workspace]
+resolver = "3"
+members = ["crates/*/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+alfred-domain = { path = "crates/0-base/alfred-domain" }
+alfred-policy = { path = "crates/1-understand/alfred-policy" }
+alfred-intent = { path = "crates/1-understand/alfred-intent" }
+alfred-fuzzy = { path = "crates/0-base/alfred-fuzzy" }
+alfred-desktop = { path = "crates/0-base/alfred-desktop" }
+alfred-live = { path = "crates/3-senses/alfred-live" }
+alfred-admin-close = { path = "crates/5-hands/alfred-admin-close" }
+alfred-windows = { path = "crates/5-hands/alfred-windows" }
+alfred-exec = { path = "crates/6-core/alfred-exec" }
+alfred-journal = { path = "crates/6-core/alfred-journal" }
+alfred-system = { path = "crates/5-hands/alfred-system" }
+alfred-packages = { path = "crates/5-hands/alfred-packages" }
+alfred-health = { path = "crates/5-hands/alfred-health" }
+alfred-app-maps = { path = "crates/4-knowledge/alfred-app-maps" }
+alfred-app-commands = { path = "crates/1-understand/alfred-app-commands" }
+alfred-resources = { path = "crates/4-knowledge/alfred-resources" }
+alfred-plan = { path = "crates/1-understand/alfred-plan" }
+alfred-turn = { path = "crates/6-core/alfred-turn", default-features = false }
+alfred-claude = { path = "crates/2-brain/alfred-claude" }
+alfred-brains = { path = "crates/2-brain/alfred-brains" }
+alfred-memory = { path = "crates/4-knowledge/alfred-memory" }
+alfred-plan-cache = { path = "crates/4-knowledge/alfred-plan-cache" }
+alfred-pages = { path = "crates/4-knowledge/alfred-pages" }
+alfred-pocket = { path = "crates/4-knowledge/alfred-pocket" }
+alfred-methods = { path = "crates/4-knowledge/alfred-methods" }
+alfred-sight = { path = "crates/3-senses/alfred-sight" }
+alfred-ocr = { path = "crates/3-senses/alfred-ocr" }
+alfred-knowledge = { path = "crates/4-knowledge/alfred-knowledge" }
+alfred-lessons = { path = "crates/4-knowledge/alfred-lessons" }
+alfred-predict = { path = "crates/4-knowledge/alfred-predict" }
+alfred-tasks = { path = "crates/6-core/alfred-tasks" }
+alfred-files = { path = "crates/5-hands/alfred-files" }
+alfred-web = { path = "crates/5-hands/alfred-web" }
+alfred-webapp = { path = "crates/5-hands/alfred-webapp" }
+alfred-ear = { path = "crates/7-voice/alfred-ear" }
+alfred-voice = { path = "crates/7-voice/alfred-voice" }
+alfred-voice-records = { path = "crates/7-voice/alfred-voice-records" }
+alfred-draw = { path = "crates/5-hands/alfred-draw" }
+alfred-figma = { path = "crates/5-hands/alfred-figma" }
+alfred-office = { path = "crates/5-hands/alfred-office" }
+alfred-papers = { path = "crates/5-hands/alfred-papers" }
+alfred-pdf = { path = "crates/5-hands/alfred-pdf" }
+alfred-telegram = { path = "crates/8-app/alfred-telegram" }
+alfred-panes = { path = "crates/8-app/alfred-panes" }
+alfred-env = { path = "crates/0-base/alfred-env" }
+resvg = { version = "0.51", default-features = false, features = ["text", "system-fonts", "memmap-fonts"] }
+roxmltree = "0.21"
+alfred-run = { path = "crates/8-app/alfred-run", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# MessagePack: на нём говорит живой синтез Fish Audio.
+rmp-serde = "1.3"
+idna = "1.1"
+thiserror = "2"
+# Эхоподавитель WebRTC на чистом Rust (BSD-3-Clause).
+sonora = "=0.3.0"
+tungstenite = { version = "0.30", default-features = false, features = ["handshake", "native-tls"] }
+# Тот же tungstenite, но без TLS: слух говорит с локальным сервером по ws://.
+tungstenite-plain = { package = "tungstenite", version = "0.30", default-features = false, features = ["handshake"] }
+windows = { version = "0.101", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+unwrap_used = "warn"
+expect_used = "warn"
+dbg_macro = "warn"
+print_stdout = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

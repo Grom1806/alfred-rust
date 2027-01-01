@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<style>
+  body { font: 12px Inter, sans-serif; margin: 12px; color: var(--figma-color-text, #222); }
+  input { width: 100%; box-sizing: border-box; margin: 4px 0 8px; padding: 4px; }
+</style>
+<label for="token">Ключ Альфреда (вставить один раз)</label>
+<input id="token" type="password" autocomplete="off">
+<button id="save">Подключить</button>
+<p id="status">Запуск…</p>
+<script>
+  const URL = 'ws://localhost:47821';
+  const PLUGIN = 'alfred-figma-driver';
+  const input = document.getElementById('token');
+  const status = document.getElementById('status');
+  let token = '';
+  let socket = null;
+  let timer = null;
+
+  const say = (text) => { status.textContent = text; };
+  const toCode = (message) => parent.postMessage({ pluginMessage: message }, '*');
+
+  function connect() {
+    clearTimeout(timer);
+    if (socket) { socket.onclose = null; socket.close(); socket = null; }
+    if (!token) { say('Нужен ключ.'); return; }
+    let denied = false;
+    const ws = new WebSocket(URL);
+    socket = ws;
+    ws.onopen = () => ws.send(JSON.stringify({ type: 'hello', plugin: PLUGIN, token }));
+    ws.onmessage = (event) => {
+      let m;
+      try { m = JSON.parse(event.data); } catch (e) { return; }
+      if (m.type === 'ready') say('Связь с Альфредом есть.');
+      else if (m.type === 'denied') { denied = true; say('Ключ не подошёл.'); }
+      else if (m.type === 'ping') ws.send('{"type":"pong"}');
+      else if (m.type === 'job' || m.type === 'cancel') toCode(m);
+    };
+    ws.onclose = () => {
+      if (denied) return;
+      say('Жду Альфреда…');
+      timer = setTimeout(connect, 2000);
+    };
+  }
+
+  window.onmessage = (event) => {
+    const m = event.data && event.data.pluginMessage;
+    if (!m) return;
+    if (m.type === 'token') { token = m.token; input.value = token; connect(); return; }
+    if (!socket || socket.readyState !== WebSocket.OPEN) return;
+    if (m.type === 'png') socket.send(m.bytes);
+    else if (m.type === 'op' || m.type === 'done') socket.send(JSON.stringify(m));
+  };
+  document.getElementById('save').onclick = () => {
+    token = input.value.trim();
+    toCode({ type: 'save_token', token });
+    connect();
+  };
+  toCode({ type: 'load_token' });
+</script>

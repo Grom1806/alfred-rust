@@ -1,0 +1,104 @@
+say Двигатель крутит колёса маленькими вспышками внутри цилиндра.
+draw двигатель в разрезе
+part walls 0 0 0
+box deep 0 184 -52 140 156 8 2
+box mid -61 184 -8 18 156 82 4
+box mid 61 184 -8 18 156 82 4
+part head 0 272 0
+box deep 0 272 -8 140 20 82 4
+tube light 11 11 -62 274 0 -96 280 0 -122 298 0 -150 300 0
+tube light 11 11 62 274 0 96 280 0 122 298 0 150 300 0
+part crank 0 46 0
+cone deep 0 46 -30 42 42 14 tilt 90 0 0
+cone mint 0 46 -16 13 13 44 tilt 90 0 0
+cone light 0 76 -16 9 9 34 tilt 90 0 0
+part rod on crank 0 76 6
+rod light 0 76 6 0 206 6 10 8
+ring white 0 76 6 13 5
+part piston 0 212 0
+cone mint 0 194 0 50 50 46
+cone dark 0 230 0 50.600 50.600 4
+cone dark 0 220 0 50.600 50.600 4
+part valveA 0 262 0
+rod white -26 256 6 -26 304 6 4 4
+cone white -26 248 6 16 7 8
+part valveB 0 262 0
+rod white 26 256 6 26 304 6 4 4
+cone white 26 248 6 16 7 8
+say Поршень ходит вверх и вниз, а шатун превращает это в вращение вала.
+label piston поршень
+label crank вал
+go piston 0 -60 0
+go crank 0 0 0 0 0 -180
+go rod 0 0 0 0 0 180
+go piston 0 0 0
+go crank 0 0 0 0 0 -360
+go rod 0 0 0 0 0 360
+say Первый такт: клапан открыт, поршень идёт вниз и втягивает воздух с бензином.
+label crank
+big 1 впуск
+label valveA клапан
+go valveA 0 -14 0
+more
+part mix 0 214 0
+ball #7fb8a4 -30 232 14 6 6 6
+ball #7fb8a4 -8 224 24 5 5 5
+ball #7fb8a4 16 236 18 6 6 6
+ball #7fb8a4 32 220 12 5 5 5
+ball #7fb8a4 -20 206 20 6 6 6
+ball #7fb8a4 6 200 26 5 5 5
+ball #7fb8a4 26 204 18 6 6 6
+ball #7fb8a4 -34 214 8 5 5 5
+move bob 4 0.6
+from -90 70 0 0 0 0
+then 0.9 0 0 0 0 0 0
+go piston 0 -60 0
+go crank 0 0 0 0 0 -540
+go rod 0 0 0 0 0 540
+say Второй такт: клапан закрыт, поршень сжимает смесь в десять раз.
+big 2 сжатие
+label valveA
+go valveA 0 0 0
+go mix 0 22 0
+go piston 0 -6 0
+go crank 0 0 0 0 0 -720
+go rod 0 0 0 0 0 720
+say Третий такт: искра, вспышка, и поршень летит вниз. Сила рождается только здесь.
+big 3 вспышка
+drop mix
+more
+part fire 0 226 10
+melt 12
+ball accent 0 226 12 34 18 20 plain
+ball accent -22 214 14 18 20 14 plain
+ball accent 22 214 14 18 20 14 plain
+ball #ffb06a 0 224 28 20 11 10 plain
+move pulse 0.08 0.3
+label fire вспышка
+go piston 0 -60 0
+go crank 0 0 0 0 0 -900
+go rod 0 0 0 0 0 900
+say Четвёртый такт: открыт второй клапан, поршень выталкивает дым наружу.
+big 4 выпуск
+drop fire
+label piston
+go valveB 0 -14 0
+more
+part smoke 140 300 0
+melt 14
+ball #9aa8a2 142 304 6 16 13 13
+ball #9aa8a2 160 316 0 18 15 14
+ball #9aa8a2 156 296 4 14 12 12
+move bob 6 1.4
+from -70 -40 0 0 0 0
+then 1.2 0 0 0 0 0 0
+label smoke дым
+go piston 0 0 0
+go crank 0 0 0 0 0 -1080
+go rod 0 0 0 0 0 1080
+say Главное: из четырёх движений толкает одно, поэтому цилиндров ставят несколько, и вал крутится ровно.
+drop smoke
+big
+go valveB 0 0 0
+light crank
+label crank крутит колёса

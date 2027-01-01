@@ -1,0 +1,21 @@
+[package]
+name = "alfred-lessons"
+description = "Мастерство: как Альфред учится любой программе пробами с оценкой, а не заготовками под неё."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-knowledge.workspace = true
+alfred-plan-cache.workspace = true
+alfred-domain.workspace = true
+alfred-desktop.workspace = true
+alfred-app-maps.workspace = true
+alfred-resources.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

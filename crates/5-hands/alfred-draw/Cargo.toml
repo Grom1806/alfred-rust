@@ -1,0 +1,20 @@
+[package]
+name = "alfred-draw"
+description = "Рисование руками Альфреда: векторная сцена из SVG, план мазков для Paint и вставка SVG в векторные программы."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-desktop.workspace = true
+alfred-app-commands.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+resvg.workspace = true
+roxmltree.workspace = true
+
+[lints]
+workspace = true

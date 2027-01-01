@@ -1,0 +1,18 @@
+[package]
+name = "alfred-webapp"
+description = "Веб-платформы и панели управления: общий способ освоить любой незнакомый сайт (модель страницы, обход, умения с проверкой, книга)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-web.workspace = true
+alfred-lessons.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

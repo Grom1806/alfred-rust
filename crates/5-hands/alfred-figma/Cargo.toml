@@ -1,0 +1,20 @@
+[package]
+name = "alfred-figma"
+description = "Родной драйвер Figma: словарь операций, проверка и локальный WebSocket для плагина Альфреда."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tungstenite-plain.workspace = true
+
+[dev-dependencies]
+alfred-plan.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "alfred-predict-ui"
+description = "Переходник: руки внутри окон (UiHands) → факты для alfred-predict."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-desktop.workspace = true
+alfred-domain.workspace = true
+alfred-predict.workspace = true
+
+[lints]
+workspace = true

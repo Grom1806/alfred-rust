@@ -1,0 +1,234 @@
+{
+ "app": "notepadpp",
+ "name": "Notepad++",
+ "exes": [
+  "notepad++.exe"
+ ],
+ "aliases": [
+  "notepad++",
+  "нотпад плюс плюс",
+  "блокнот плюс плюс",
+  "notepad plus plus"
+ ],
+ "source": "основная раскладка Windows; не сверена с официальной таблицей",
+ "commands": [
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохранить",
+    "сохрани файл",
+    "сохрани документ",
+    "save",
+    "save file"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "save_all",
+   "phrases": [
+    "сохрани все",
+    "сохрани все файлы",
+    "save all"
+   ],
+   "steps": [
+    "key:ctrl+shift+s"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find",
+   "phrases": [
+    "поиск",
+    "открой поиск",
+    "поиск в файле",
+    "find in file",
+    "find"
+   ],
+   "steps": [
+    "key:ctrl+f"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "replace",
+   "phrases": [
+    "замени",
+    "открой замену",
+    "найди и замени",
+    "replace"
+   ],
+   "steps": [
+    "key:ctrl+h"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find_in_files",
+   "phrases": [
+    "поиск по проекту",
+    "найди во всех файлах",
+    "find in files"
+   ],
+   "steps": [
+    "key:ctrl+shift+f"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "go_line",
+   "phrases": [
+    "перейди на строку",
+    "перейти на строку",
+    "иди на строку",
+    "go to line"
+   ],
+   "steps": [
+    "key:ctrl+g",
+    "wait:80",
+    "type:{arg}",
+    "key:enter"
+   ],
+   "arg": "number",
+   "unverified": true
+  },
+  {
+   "id": "comment_line",
+   "phrases": [
+    "закомментируй",
+    "закомментируй строку",
+    "раскомментируй",
+    "comment line",
+    "toggle comment"
+   ],
+   "steps": [
+    "key:ctrl+q"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "new_file",
+   "phrases": [
+    "новый файл",
+    "создай файл",
+    "new file"
+   ],
+   "steps": [
+    "key:ctrl+n"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "open_file",
+   "phrases": [
+    "открой файл",
+    "открыть файл",
+    "open file"
+   ],
+   "steps": [
+    "key:ctrl+o"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "close_tab",
+   "phrases": [
+    "закрой файл",
+    "закрой текущий файл",
+    "close file"
+   ],
+   "steps": [
+    "key:ctrl+w"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+y"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "duplicate_line",
+   "phrases": [
+    "дублируй строку",
+    "продублируй строку",
+    "duplicate line"
+   ],
+   "steps": [
+    "key:ctrl+d"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "delete_line",
+   "phrases": [
+    "удали строку",
+    "delete line"
+   ],
+   "steps": [
+    "key:ctrl+l"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "move_line_up",
+   "phrases": [
+    "строку вверх",
+    "подними строку",
+    "move line up"
+   ],
+   "steps": [
+    "key:ctrl+shift+up"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "move_line_down",
+   "phrases": [
+    "строку вниз",
+    "опусти строку",
+    "move line down"
+   ],
+   "steps": [
+    "key:ctrl+shift+down"
+   ],
+   "unverified": true
+  }
+ ]
+}

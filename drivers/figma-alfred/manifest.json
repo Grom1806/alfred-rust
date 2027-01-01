@@ -1,0 +1,14 @@
+{
+  "name": "Alfred",
+  "id": "alfred-figma-driver",
+  "api": "1.0.0",
+  "editorType": ["figma"],
+  "main": "code.js",
+  "ui": "ui.html",
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "devAllowedDomains": ["ws://localhost:47821"],
+    "reasoning": "Только локальное приложение Alfred на этом компьютере."
+  }
+}

@@ -1,0 +1,88 @@
+[package]
+name = "alfred-windows"
+description = "Настоящий рабочий стол Windows: реализация Desktop через Win32 (единственное место с unsafe)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-desktop.workspace = true
+alfred-fuzzy.workspace = true
+alfred-draw.workspace = true
+alfred-office.workspace = true
+thiserror.workspace = true
+serde_json.workspace = true
+sonora.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+alfred-admin-close.workspace = true
+alfred-env.workspace = true
+alfred-live.workspace = true
+alfred-app-maps.workspace = true
+alfred-pocket.workspace = true
+alfred-ocr.workspace = true
+alfred-sight.workspace = true
+windows = { workspace = true, features = [
+    "Wdk_System_Threading",
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Imaging",
+    "Win32_Storage_Xps",
+    "Win32_System_StationsAndDesktops",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_HiDpi",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_RemoteDesktop",
+    "Win32_UI_Shell",
+    "Win32_System_Registry",
+    "Win32_UI_Accessibility",
+    "Win32_UI_Controls",
+    "Win32_UI_Input",
+    "Win32_UI_Input_Pointer",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_Com",
+    "Win32_System_Ole",
+    "Win32_System_Variant",
+    "Win32_Media_Audio",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Console",
+    "Win32_Security",
+    "Win32_Security_Credentials",
+    "Win32_Storage_FileSystem",
+    "Win32_Storage_Packaging_Appx",
+    "Win32_System_Power",
+    "Win32_System_JobObjects",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Shutdown",
+    "Win32_System_SystemInformation",
+    "Win32_System_DataExchange",
+    "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Foundation",
+    "ApplicationModel",
+    "Management_Deployment",
+    "Media_Core",
+    "Media_SpeechSynthesis",
+    "Storage_Search",
+    "Storage_Streams",
+    "Graphics_Capture",
+    "Graphics_DirectX_Direct3D11",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_WinRT_Direct3D11",
+    "Win32_System_WinRT_Graphics_Capture",
+] }
+
+[dev-dependencies]
+alfred-intent.workspace = true
+alfred-app-commands.workspace = true
+
+[lints]
+workspace = true

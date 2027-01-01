@@ -1,0 +1,20 @@
+[package]
+name = "alfred-office"
+description = "Родной драйвер Office: словарь операций, проверка и построение настоящих объектов PowerPoint, Word и Excel."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-fuzzy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+alfred-plan.workspace = true
+
+[lints]
+workspace = true

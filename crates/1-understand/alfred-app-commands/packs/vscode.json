@@ -1,0 +1,456 @@
+{
+ "app": "vscode",
+ "name": "VS Code",
+ "exes": [
+  "code.exe",
+  "code - insiders.exe"
+ ],
+ "aliases": [
+  "vs code",
+  "vscode",
+  "визуал студио код",
+  "вс код",
+  "в эс код",
+  "visual studio code",
+  "студио код"
+ ],
+ "palette": "ctrl+shift+p",
+ "source": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf",
+ "commands": [
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохранить",
+    "сохрани файл",
+    "сохрани документ",
+    "save",
+    "save file"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "menu": "Save"
+  },
+  {
+   "id": "save_all",
+   "phrases": [
+    "сохрани все",
+    "сохрани все файлы",
+    "save all"
+   ],
+   "steps": [
+    "key:ctrl+k s"
+   ]
+  },
+  {
+   "id": "open_file",
+   "phrases": [
+    "открой файл",
+    "открыть файл",
+    "open file"
+   ],
+   "steps": [
+    "key:ctrl+o"
+   ],
+   "dialog": true
+  },
+  {
+   "id": "open_folder",
+   "phrases": [
+    "открой папку проекта",
+    "открой папку в редакторе",
+    "open folder"
+   ],
+   "steps": [
+    "key:ctrl+k ctrl+o"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "quick_open",
+   "phrases": [
+    "быстро открой файл",
+    "найди файл в проекте",
+    "quick open",
+    "go to file"
+   ],
+   "steps": [
+    "key:ctrl+p"
+   ]
+  },
+  {
+   "id": "find",
+   "phrases": [
+    "поиск",
+    "открой поиск",
+    "поиск в файле",
+    "find in file",
+    "find"
+   ],
+   "steps": [
+    "key:ctrl+f"
+   ]
+  },
+  {
+   "id": "replace",
+   "phrases": [
+    "замени",
+    "открой замену",
+    "найди и замени",
+    "replace"
+   ],
+   "steps": [
+    "key:ctrl+h"
+   ]
+  },
+  {
+   "id": "find_in_files",
+   "phrases": [
+    "поиск по проекту",
+    "найди во всех файлах",
+    "find in files"
+   ],
+   "steps": [
+    "key:ctrl+shift+f"
+   ]
+  },
+  {
+   "id": "go_line",
+   "phrases": [
+    "перейди на строку",
+    "перейти на строку",
+    "иди на строку",
+    "go to line"
+   ],
+   "steps": [
+    "key:ctrl+g",
+    "wait:80",
+    "type:{arg}",
+    "key:enter"
+   ],
+   "arg": "number"
+  },
+  {
+   "id": "new_terminal",
+   "phrases": [
+    "новый терминал",
+    "открой новый терминал",
+    "new terminal"
+   ],
+   "steps": [
+    "key:ctrl+shift+backtick"
+   ]
+  },
+  {
+   "id": "toggle_terminal",
+   "phrases": [
+    "открой терминал",
+    "покажи терминал",
+    "скрой терминал",
+    "терминал",
+    "toggle terminal",
+    "open terminal"
+   ],
+   "steps": [
+    "key:ctrl+backtick"
+   ]
+  },
+  {
+   "id": "debug",
+   "phrases": [
+    "запусти отладку",
+    "отладка",
+    "начни отладку",
+    "start debugging",
+    "debug"
+   ],
+   "steps": [
+    "key:f5"
+   ]
+  },
+  {
+   "id": "run",
+   "phrases": [
+    "запусти программу",
+    "запусти код",
+    "запусти без отладки",
+    "run",
+    "run code"
+   ],
+   "steps": [
+    "key:ctrl+f5"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "comment_line",
+   "phrases": [
+    "закомментируй",
+    "закомментируй строку",
+    "раскомментируй",
+    "comment line",
+    "toggle comment"
+   ],
+   "steps": [
+    "key:ctrl+slash"
+   ]
+  },
+  {
+   "id": "format_document",
+   "phrases": [
+    "отформатируй",
+    "отформатируй документ",
+    "отформатируй код",
+    "format document",
+    "format code"
+   ],
+   "steps": [
+    "key:shift+alt+f"
+   ]
+  },
+  {
+   "id": "split_editor",
+   "phrases": [
+    "раздели редактор",
+    "раздели окно редактора",
+    "split editor"
+   ],
+   "steps": [
+    "key:ctrl+backslash"
+   ]
+  },
+  {
+   "id": "toggle_sidebar",
+   "phrases": [
+    "боковая панель",
+    "скрой боковую панель",
+    "покажи боковую панель",
+    "toggle sidebar"
+   ],
+   "steps": [
+    "key:ctrl+b"
+   ]
+  },
+  {
+   "id": "command_palette",
+   "phrases": [
+    "палитра команд",
+    "открой палитру команд",
+    "command palette"
+   ],
+   "steps": [
+    "key:ctrl+shift+p"
+   ]
+  },
+  {
+   "id": "new_file",
+   "phrases": [
+    "новый файл",
+    "создай файл",
+    "new file"
+   ],
+   "steps": [
+    "key:ctrl+n"
+   ]
+  },
+  {
+   "id": "close_tab",
+   "phrases": [
+    "закрой файл",
+    "закрой текущий файл",
+    "close file"
+   ],
+   "steps": [
+    "key:ctrl+w"
+   ]
+  },
+  {
+   "id": "go_definition",
+   "phrases": [
+    "перейди к определению",
+    "к определению",
+    "go to definition"
+   ],
+   "steps": [
+    "key:f12"
+   ]
+  },
+  {
+   "id": "rename_symbol",
+   "phrases": [
+    "переименуй символ",
+    "переименуй переменную",
+    "rename symbol"
+   ],
+   "steps": [
+    "key:f2"
+   ]
+  },
+  {
+   "id": "duplicate_line",
+   "phrases": [
+    "дублируй строку",
+    "продублируй строку",
+    "duplicate line"
+   ],
+   "steps": [
+    "key:shift+alt+down"
+   ]
+  },
+  {
+   "id": "delete_line",
+   "phrases": [
+    "удали строку",
+    "delete line"
+   ],
+   "steps": [
+    "key:ctrl+shift+k"
+   ]
+  },
+  {
+   "id": "move_line_up",
+   "phrases": [
+    "строку вверх",
+    "подними строку",
+    "move line up"
+   ],
+   "steps": [
+    "key:alt+up"
+   ]
+  },
+  {
+   "id": "move_line_down",
+   "phrases": [
+    "строку вниз",
+    "опусти строку",
+    "move line down"
+   ],
+   "steps": [
+    "key:alt+down"
+   ]
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ]
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+y"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "toggle_wrap",
+   "phrases": [
+    "перенос строк",
+    "переключи перенос строк",
+    "toggle word wrap"
+   ],
+   "steps": [
+    "key:alt+z"
+   ]
+  },
+  {
+   "id": "zen_mode",
+   "phrases": [
+    "режим дзен",
+    "zen mode"
+   ],
+   "steps": [
+    "key:ctrl+k z"
+   ]
+  },
+  {
+   "id": "toggle_panel",
+   "phrases": [
+    "нижняя панель",
+    "покажи нижнюю панель",
+    "toggle panel"
+   ],
+   "steps": [
+    "key:ctrl+j"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "toggle_breakpoint",
+   "phrases": [
+    "точка останова",
+    "поставь точку останова",
+    "toggle breakpoint"
+   ],
+   "steps": [
+    "key:f9"
+   ]
+  },
+  {
+   "id": "step_over",
+   "phrases": [
+    "шаг через",
+    "step over"
+   ],
+   "steps": [
+    "key:f10"
+   ]
+  },
+  {
+   "id": "step_into",
+   "phrases": [
+    "шаг внутрь",
+    "step into"
+   ],
+   "steps": [
+    "key:f11"
+   ]
+  },
+  {
+   "id": "quick_fix",
+   "phrases": [
+    "быстрое исправление",
+    "quick fix"
+   ],
+   "steps": [
+    "key:ctrl+period"
+   ]
+  },
+  {
+   "id": "reload_window",
+   "phrases": [
+    "перезагрузи окно редактора",
+    "reload window"
+   ],
+   "steps": [
+    "palette:Developer: Reload Window"
+   ],
+   "unverified": true
+  }
+ ]
+}

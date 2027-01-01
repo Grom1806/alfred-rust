@@ -1,0 +1,9 @@
+! soffice
+? Position
+press Insert > Text Box
+type Title
+press View > Sidebar
+set Width = 20
+set Height = 3
+set Horizontal position = 4
+set Vertical position = 2

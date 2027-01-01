@@ -1,0 +1,16 @@
+[package]
+name = "alfred-packages"
+description = "Установка программ по имени через winget: поиск в каталоге, выбор пакета, установка по точному номеру. Без unsafe, без админа."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-env.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

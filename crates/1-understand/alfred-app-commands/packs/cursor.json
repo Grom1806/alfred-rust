@@ -1,0 +1,53 @@
+{
+ "app": "cursor",
+ "name": "Cursor",
+ "exes": [
+  "cursor.exe"
+ ],
+ "aliases": [
+  "cursor",
+  "курсор",
+  "курсоре"
+ ],
+ "extends": "vscode",
+ "palette": "ctrl+shift+p",
+ "source": "основа VS Code; ИИ-сочетания Cursor не сверены",
+ "commands": [
+  {
+   "id": "ai_chat",
+   "phrases": [
+    "чат курсора",
+    "открой чат",
+    "ai chat"
+   ],
+   "steps": [
+    "key:ctrl+l"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "ai_edit",
+   "phrases": [
+    "правка курсором",
+    "ai edit",
+    "inline edit"
+   ],
+   "steps": [
+    "key:ctrl+k"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "ai_composer",
+   "phrases": [
+    "композер",
+    "открой композер",
+    "composer"
+   ],
+   "steps": [
+    "key:ctrl+i"
+   ],
+   "unverified": true
+  }
+ ]
+}

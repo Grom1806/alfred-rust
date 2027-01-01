@@ -1,0 +1,21 @@
+[package]
+name = "alfred-app-maps"
+description = "Карты программ: Альфред в фоне читает интерфейс программы один раз и потом находит пункт по имени без обхода дерева."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-desktop.workspace = true
+alfred-domain.workspace = true
+alfred-fuzzy.workspace = true
+alfred-app-commands.workspace = true
+alfred-resources.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

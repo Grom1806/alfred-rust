@@ -1,0 +1,20 @@
+[package]
+name = "alfred-journal"
+description = "Журнал на диске: намерения (JSONL, fsync перед действием) и события хода."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+alfred-desktop.workspace = true
+alfred-exec.workspace = true
+
+[lints]
+workspace = true

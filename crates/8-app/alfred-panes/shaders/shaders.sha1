@@ -1,0 +1,8 @@
+16805024069b2da6dc85d6f72f56bfa61242357a  dots.hlsl
+d0498c318a626b19010eb31c773cd058c6b842aa  veil.hlsl
+8e2e51363f6a503938fee00e5b4b20981ad0ed08  cloth_ps.dxbc
+5fbc40b11cbdb2181236ac6c3e2a1c8efb470288  cloth_vs.dxbc
+254958c5fd4c1c8ff9e83d37d9a4ea6c4543df4f  dot_ps.dxbc
+1b23fa9a59f42b68283be33716baab3e2de4ebbe  dot_vs.dxbc
+ea14329a71bf05c8627acf39e0190ba8d1b055a5  fly_ps.dxbc
+3952e70e355cac5fc191d2ec27b2a1eb414c7940  fly_vs.dxbc

@@ -1,0 +1,291 @@
+{
+ "app": "resolve",
+ "name": "DaVinci Resolve",
+ "exes": [
+  "resolve.exe"
+ ],
+ "aliases": [
+  "resolve",
+  "резолв",
+  "резолве",
+  "давинчи",
+  "davinci",
+  "davinci resolve",
+  "давинчи резолв"
+ ],
+ "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-15-Keyboard-Shortcuts.pdf (Mac-таблица, Cmd=Ctrl, Option=Alt)",
+ "commands": [
+  {
+   "id": "play_pause",
+   "phrases": [
+    "пауза",
+    "играй",
+    "воспроизведи",
+    "останови",
+    "включи воспроизведение",
+    "play",
+    "pause",
+    "play pause"
+   ],
+   "steps": [
+    "key:space"
+   ]
+  },
+  {
+   "id": "shuttle_back",
+   "phrases": [
+    "назад в перемотке",
+    "перемотка назад",
+    "shuttle back"
+   ],
+   "steps": [
+    "key:j"
+   ]
+  },
+  {
+   "id": "shuttle_stop",
+   "phrases": [
+    "стоп перемотки",
+    "shuttle stop"
+   ],
+   "steps": [
+    "key:k"
+   ]
+  },
+  {
+   "id": "shuttle_forward",
+   "phrases": [
+    "вперёд в перемотке",
+    "перемотка вперёд",
+    "shuttle forward"
+   ],
+   "steps": [
+    "key:l"
+   ]
+  },
+  {
+   "id": "cut_here",
+   "phrases": [
+    "разрежь здесь",
+    "разрежь",
+    "разрежь тут",
+    "режь здесь",
+    "разрез здесь",
+    "cut here",
+    "split here",
+    "split clip"
+   ],
+   "steps": [
+    "key:ctrl+backslash"
+   ]
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ]
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+shift+z"
+   ]
+  },
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохрани проект",
+    "сохранить",
+    "save",
+    "save project"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "menu": "Save"
+  },
+  {
+   "id": "next_edit",
+   "phrases": [
+    "следующий разрез",
+    "следующая склейка",
+    "next edit"
+   ],
+   "steps": [
+    "key:down"
+   ]
+  },
+  {
+   "id": "prev_edit",
+   "phrases": [
+    "предыдущий разрез",
+    "предыдущая склейка",
+    "previous edit"
+   ],
+   "steps": [
+    "key:up"
+   ]
+  },
+  {
+   "id": "zoom_in",
+   "phrases": [
+    "приблизь таймлайн",
+    "увеличь таймлайн",
+    "zoom in"
+   ],
+   "steps": [
+    "key:ctrl+equal"
+   ]
+  },
+  {
+   "id": "zoom_out",
+   "phrases": [
+    "отдали таймлайн",
+    "уменьши таймлайн",
+    "zoom out"
+   ],
+   "steps": [
+    "key:ctrl+minus"
+   ]
+  },
+  {
+   "id": "zoom_fit",
+   "phrases": [
+    "покажи весь таймлайн",
+    "весь таймлайн",
+    "zoom to fit"
+   ],
+   "steps": [
+    "key:shift+z"
+   ]
+  },
+  {
+   "id": "ripple_delete",
+   "phrases": [
+    "удали со сдвигом",
+    "удали и сдвинь",
+    "ripple delete"
+   ],
+   "steps": [
+    "key:shift+delete"
+   ]
+  },
+  {
+   "id": "mark_in",
+   "phrases": [
+    "начало",
+    "отметь начало",
+    "mark in"
+   ],
+   "steps": [
+    "key:i"
+   ]
+  },
+  {
+   "id": "mark_out",
+   "phrases": [
+    "конец",
+    "отметь конец",
+    "mark out"
+   ],
+   "steps": [
+    "key:o"
+   ]
+  },
+  {
+   "id": "add_marker",
+   "phrases": [
+    "поставь маркер",
+    "маркер",
+    "add marker"
+   ],
+   "steps": [
+    "key:m"
+   ]
+  },
+  {
+   "id": "snapping",
+   "phrases": [
+    "привязка",
+    "переключи привязку",
+    "snapping"
+   ],
+   "steps": [
+    "key:n"
+   ]
+  },
+  {
+   "id": "import_media",
+   "phrases": [
+    "импортируй медиа",
+    "импорт файлов",
+    "добавь файлы",
+    "import media"
+   ],
+   "steps": [
+    "key:ctrl+i"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "page_edit",
+   "phrases": [
+    "страница монтаж",
+    "открой монтаж",
+    "edit page"
+   ],
+   "steps": [
+    "key:shift+4"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "page_deliver",
+   "phrases": [
+    "страница вывода",
+    "открой страницу экспорта",
+    "deliver page"
+   ],
+   "steps": [
+    "key:shift+8"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "razor_tool",
+   "phrases": [
+    "инструмент лезвие",
+    "бритва",
+    "razor tool"
+   ],
+   "steps": [
+    "key:b"
+   ]
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  }
+ ]
+}

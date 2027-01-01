@@ -1,0 +1,28 @@
+[package]
+name = "alfred-exec"
+description = "Единственный исполнитель действий: журнал намерений, защита от повтора, проверка результата, отмена."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-desktop.workspace = true
+alfred-system.workspace = true
+alfred-app-maps.workspace = true
+alfred-app-commands.workspace = true
+alfred-intent.workspace = true
+alfred-health.workspace = true
+alfred-lessons.workspace = true
+alfred-pages.workspace = true
+alfred-pocket.workspace = true
+alfred-sight.workspace = true
+# Нечёткое имя элемента: «сохронить» находит «Сохранить» там, где подстроки нет.
+alfred-fuzzy.workspace = true
+# Только `ForeignText`: чужой текст страницы с `Debug` и `Serialize`, не раскрывающими содержимое.
+alfred-web = { workspace = true }
+
+[lints]
+workspace = true

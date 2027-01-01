@@ -1,0 +1,1100 @@
+# Сцены дел, тем же языком, каким мозг рисует картины (alfred-plan, show/language.txt).
+#
+# scene ИМЯ  начало: видно, пока дело идёт
+# again      то же дело ещё раз подряд
+# done       вышло
+# fail       не вышло; нет этой части: клонится первая вещь
+#
+# {1} {2} …  имена по порядку, {big} главное число
+# {all}      первое имя этого дела и всех таких же перед ним: «7, 10 и 19 января»
+# {thing1}   вещь по виду файла с этим именем
+# {hour} {minute}  повороты стрелок к времени из главного числа
+# ?2 строка  только если есть второе имя, !2 строка  только если его нет
+# ?icon строка  только если нашёлся настоящий значок программы: его ставит слово icon
+# Без нужного имени пропускается и сама строка.
+# В итоге имена и число уже те, что узнали руки: «отчёт» стал «отчёт.docx».
+# Две сцены с одним именем: одно и то же дело не всегда выглядит одинаково.
+
+# with ИМЯ   строки другой сцены, её начало
+# next ВЕЩЬ ИМЯ  от прошлого дела на картине осталась эта вещь: всё остальное уходит, а дело
+#            продолжается с ней сценой ИМЯ. Без этого вся работа на сайтах мелькала бы глобусами
+# go … xРАЗМЕР  часть сдвигается и становится во столько раз больше, x0 значит исчезает
+#
+# Дело, которое само мгновенно, после себя показывает одно движение не длиннее секунды, и картина
+# остаётся такой, как получилось. Камера держит картину посередине, поэтому сдвиг виден только
+# рядом с тем, что стоит, а одинокой вещи нужен поворот.
+
+# ФАЙЛЫ
+
+scene found
+more
+!2 use {thing1} as a 0 10 40 210 0
+!2 from 0 60 -140 0 0 20
+!2 then 0.9 0 0 0
+?2 !3 use {thing1} as a -84 0 24 150 5
+?3 use {thing1} as a -122 0 24 134 6
+?2 from 122 70 -120 0 0 24
+?2 then 0.9 0 0 0
+label a {1}
+!3 use {thing2} as b 84 0 24 150 -5
+?3 use {thing2} as b 0 96 -20 134 0
+?2 from 0 -20 -90 0 0 -20
+?2 then 1 0 0 0
+label b {2}
+use {thing3} as c 122 0 24 134 -6
+?3 from -122 70 -120 0 0 -24
+?3 then 1.1 0 0 0
+label c {3}
+?2 big {big}
+
+scene look
+draw поиск файла
+use shelf 0 0 -40 270 0
+use magnifier as lens 34 60 66 140 0
+move slide 44 2.6
+move bob 30 3.4 0.3
+label lens {1}
+done
+?1 drop lens
+?1 drop shelf
+?1 with found
+!1 label lens
+!1 go lens 0 -52 0 0 0 -70
+fail
+label lens
+go lens 0 -52 0 0 0 -70
+
+scene look
+draw поиск с совой
+use owl -60 0 0 210 24
+use telescope 70 0 60 190 40
+move turn 16 3
+label telescope {1}
+done
+?1 drop telescope
+?1 drop owl
+?1 with found
+!1 label telescope
+!1 go telescope 0 0 0 0 60 0
+fail
+label telescope
+go telescope 0 0 0 0 60 0
+
+scene open
+draw открыть файл
+use folder 0 0 -20 250 0
+move nod 2 2
+label folder {1}
+done
+label folder
+more
+use {thing1} as file 0 34 20 200 0
+from 0 -30 -44 0 0 0
+then 0.3 0 -30 -44
+then 1 0 40 60 0 0 0
+label file {1}
+fail
+go folder 0 0 0 0 0 -8
+
+scene read-file
+draw прочитать файл
+use sheet as page -30 0 -20 290 0
+label page {1}
+use glasses 20 90 90 170 0
+move slide 26 1.8
+move bob 40 5
+again
+label page {1}
+go glasses 0 0 0
+done
+label page {1}
+go glasses 0 60 0
+fail
+go glasses 40 -60 0 0 0 -50
+
+scene enter
+draw открыть папку
+use folder 0 0 0 250 0
+label folder {1}
+done
+label folder {1}
+more
+use sheet as one -70 44 -16 150 0
+from 60 -44 0 0 0 0
+then 0.8 0 0 0 0 0 16
+use photo as two 6 96 -22 140 0
+from 0 -92 0
+then 1 0 0 0
+use grid as three 80 44 -16 140 0
+from -60 -44 0
+then 0.9 0 0 0 0 0 -16
+
+scene copy
+draw копия в папку
+use folder as to 96 0 -20 180 0
+label to {2}
+use {thing1} as file -92 0 10 150 0
+label file {1}
+done
+label file {1}
+more
+use {thing1} as twin -92 6 26 150 0
+then 0.4 94 150 -20 0 0 -8
+then 1 188 14 -46 0 0 0
+fail
+go file 0 0 0 0 0 14
+
+scene move
+draw перенос в папку
+use folder as to 92 0 -20 200 0
+label to {2}
+use {thing1} as file -96 10 26 150 0
+move bob 8 1.4
+label file {1}
+done
+label file {1}
+go file 92 150 0 0 0 -12
+go file 188 14 -46 0 0 0
+fail
+go file 0 -10 0 0 0 16
+
+scene move
+draw перевозка файла
+use folder as to 122 0 -34 170 0
+label to {2}
+use truck -96 0 24 150 90
+use {thing1} as file on truck 0 0 0 96 0
+label file {1}
+done
+label file {1}
+go truck 88 0 0
+go file 60 70 -40 0 0 -10
+go file 130 -66 -64 0 0 0
+fail
+go truck -30 0 0
+
+scene move
+draw дрон несёт файл
+use folder as to 92 0 -20 190 0
+label to {2}
+use drone -92 190 26 150 0
+move bob 6 1.2
+use {thing1} as file -92 66 26 120 0
+move bob 6 1.2
+label file {1}
+done
+label file {1}
+go drone 92 60 -20
+go file 92 60 -20
+go drone 184 20 -46
+go file 184 -40 -46
+fail
+go drone -30 10 0
+go file -30 10 0
+
+scene rename
+draw новое имя
+use {thing1} as file -20 0 0 250 0
+label file {1}
+use quill as pen 40 110 50 210 0 tilt 0 0 -34
+move hop 8 0.7
+move slide 12 0.9
+done
+label file {2}
+go pen 70 -50 0 0 0 -30
+fail
+go pen 70 -50 0 0 0 -30
+
+scene bin
+draw в корзину
+use bin 74 0 -10 210 0
+use {thing1} as file -92 10 20 140 0
+move bob 8 1.4
+label file {1}
+done
+label file {1}
+go file 120 220 -20 0 0 -24
+go file 166 30 -30 0 0 0
+fail
+go file 0 -10 0 0 0 14
+
+scene bin
+draw бумажный самолётик
+use bin 90 0 -10 180 0
+use dart as file -110 150 30 130 90
+move bob 8 1.2
+label file {1}
+done
+label file {1}
+go file 110 70 -20 0 0 10
+go file 200 -80 -40 0 0 -60
+fail
+go file 0 -120 0
+
+scene unbin
+draw из корзины
+use bin 74 0 -10 210 0
+done
+more
+use {thing1} as file -92 0 20 160 0
+from 166 40 -30 0 0 0
+then 0.4 130 220 -20 0 0 -24
+then 1.1 0 0 0
+label file {1}
+
+scene folder
+draw новая папка
+use folder 0 0 0 270 0
+from 0 0 -40 -72 0 0
+label folder {1}
+done
+label folder {1}
+go folder 0 0 0
+fail
+go folder 0 0 -40 -88 0 0
+
+scene sort
+draw раскладка по папкам
+use folder as a -114 0 -20 112 0
+use folder as b 0 0 -20 112 0 #7fb2d9 white
+use folder as c 114 0 -20 112 0 #8fc59a white
+use sheet as one -86 168 40 92 0
+move bob 8 1.6
+use photo as two 4 190 40 92 0
+move bob 8 1.9 0.4
+use clip as three 92 168 40 92 0
+move bob 8 1.7 0.7
+label b {1}
+done
+go one -28 -138 -61
+go two -4 -166 -61
+go three 22 -144 -61
+big {big}
+
+scene weigh
+draw сколько весит папка
+use scales 0 0 0 290 0
+use folder -108 90 0 92 0
+label folder {1}
+done
+go scales.beam 0 0 0 0 0 8
+go folder 15 -14 0 0 0 8
+big {big}
+
+scene fresh
+draw что нового в папке
+use folder 0 0 -20 230 0
+label folder {1}
+done
+label folder
+?1 drop folder
+?1 with found
+!1 big {big}
+
+scene shot
+draw снимок экрана
+use camera 0 0 0 230 0
+done
+more
+use photo 10 -30 130 200 0
+from 0 70 -100
+then 0.25 0 70 -100
+then 1 0 0 0 0 0 -7
+
+# ПИСЬМО И ПАМЯТЬ
+
+scene write
+draw перо пишет
+part file 0 0 0
+box white 0 128 0 196 252 5 3
+box dark -34 226 3 96 11 2 1
+label file {1}
+part one on file -82 190 3
+box mid 0 190 3 164 7 1.6 .6 plain
+from 0 0 -1.5 0 0.9 0
+then 0.9 0 0 0
+part two on file -82 158 3
+box mid 0 158 3 164 7 1.6 .6 plain
+from 0 0 -1.5 0 0.9 0
+then 0.9 0 0 -1.5 0 0.9 0
+then 1.8 0 0 0
+part three on file -82 126 3
+box mid 0 126 3 164 7 1.6 .6 plain
+from 0 0 -1.5 0 0.9 0
+then 1.8 0 0 -1.5 0 0.9 0
+then 2.7 0 0 0
+use quill as pen -78 188 10 230 0 tilt 0 0 -30
+move hop 5 0.32
+move nod 3 0.41
+from 0 0 0
+then 0.9 164 0 0
+then 1.05 0 -32 0
+then 1.8 164 -32 0
+then 1.95 0 -64 0
+then 2.7 164 -64 0
+then 2.9 110 -106 0
+done
+label file {1}
+light all
+
+scene table
+draw таблица заполняется
+part file 0 0 0
+box white 0 110 0 292 212 5 3 plain
+box mint 0 152 3.6 276 3 3 .6 plain fine 1.9
+box mint 0 120 3.6 276 3 3 .6 plain fine 1.9
+box mint 0 88 3.6 276 3 3 .6 plain fine 1.9
+box mint 0 56 3.6 276 3 3 .6 plain fine 1.9
+box mint -46 104 3.6 3 160 3 .6 plain fine 1.9
+box mint 46 104 3.6 3 160 3 .6 plain fine 1.9
+part head on file 0 200 3.4
+box #4f9a68 0 200 3.4 276 18 1.8 .6 plain
+label head {1}
+part one on file -128 168 3.4
+box dark -99 168 3.4 58 9 1.6 .6 plain
+box mid -14 168 3.4 44 9 1.6 .6 plain
+box mid 82 168 3.4 52 9 1.6 .6 plain
+from 0 0 -2.4 0 0.6 0
+then 1.2 0 0 0
+part two on file -128 136 3.4
+box dark -106 136 3.4 44 9 1.6 .6 plain
+box mid -19 136 3.4 34 9 1.6 .6 plain
+box mid 74 136 3.4 36 9 1.6 .6 plain
+from 0 0 -5 0 0.6 0
+then 1.4 0 0 -5 0 0.6 0
+then 1.5 0 0 -2.4 0 0.6 0
+then 2.7 0 0 0
+part three on file -128 104 3.4
+box dark -96 104 3.4 64 9 1.6 .6 plain
+box mid -12 104 3.4 48 9 1.6 .6 plain
+box mid 78 104 3.4 44 9 1.6 .6 plain
+from 0 0 -5 0 0.6 0
+then 2.9 0 0 -5 0 0.6 0
+then 3 0 0 -2.4 0 0.6 0
+then 4.2 0 0 0
+part four on file -128 72 3.4
+box dark -103 72 3.4 50 9 1.6 .6 plain
+box mid -17 72 3.4 38 9 1.6 .6 plain
+box mid 76 72 3.4 40 9 1.6 .6 plain
+from 0 0 -5 0 0.6 0
+then 4.4 0 0 -5 0 0.6 0
+then 4.5 0 0 -2.4 0 0.6 0
+then 5.7 0 0 0
+part total on file -128 40 3.4
+box dark -109 40 3.4 38 9 1.6 .6 plain
+box accent 86 40 3.4 60 11 1.6 .6 plain
+from 0 0 -5 0 0.6 0
+then 5.9 0 0 -5 0 0.6 0
+then 6 0 0 -2.4 0 0.6 0
+then 7.2 0 0 0
+part frame on file -92 168 5.6
+box accent -92 183 5.6 98 3.4 2 .8 plain
+box accent -92 153 5.6 98 3.4 2 .8 plain
+box accent -139 168 5.6 3.4 33 2 .8 plain
+box accent -45 168 5.6 3.4 33 2 .8 plain
+from 0 0 0
+then 1.2 184 0 0
+then 1.5 0 -32 0
+then 2.7 184 -32 0
+then 3 0 -64 0
+then 4.2 184 -64 0
+then 4.5 0 -96 0
+then 5.7 184 -96 0
+then 6 0 -128 0
+then 7.2 184 -128 0
+again
+label head {1}
+go frame 0 -64 0
+go frame 184 -64 0
+done
+label head {1}
+go frame 184 -128 0
+
+scene slides
+draw слайд собирается
+part stand 0 0 0
+rod dark 0 34 -8 0 286 -8 4.5 3.6
+rod dark 0 56 -8 -62 0 24 4 3.4
+rod dark 0 56 -8 62 0 24 4 3.4
+rod dark 0 56 -8 0 0 -66 4 3.4
+box white 0 171 6 268 186 3 1
+rod dark -138 78 6 138 78 6 4.4 4.4
+part top on stand 0 268 2
+rod mid -142 268 2 142 268 2 9 9
+ball dark -142 268 2 11 11 11
+ball dark 142 268 2 11 11 11
+label top {1}
+part title on stand -117 236 8.9
+box dark -58 238 8.9 118 12 1.6 .6 plain
+box mid -76 219 8.9 82 6 1.6 .6 plain
+from 0 0 -2.6 0 1.4 0
+then 1.1 0 0 0
+part low on stand -104 100 8.9
+box mid -104 120 8.9 28 40 1.6 .6 plain
+from 0 0 -6 -5 0 0
+then 1.4 0 0 -6 -5 0 0
+then 2.1 0 0 0
+part middle on stand -68 100 8.9
+box mid -68 131 8.9 28 62 1.6 .6 plain
+from 0 0 -6 -3.4 0 0
+then 2.1 0 0 -6 -3.4 0 0
+then 2.8 0 0 0
+part high on stand -32 100 8.9
+box accent -32 143 8.9 28 86 1.6 .6 plain
+from 0 0 -6 -2.4 0 0
+then 2.8 0 0 -6 -2.4 0 0
+then 3.6 0 0 0
+part share on stand 72 146 8.9
+ring deep 72 146 8.9 32 9 plain
+from 0 0 -14
+then 4 0 0 -14
+then 4.8 0 0 0
+part hand 14 228 24
+flat dark 14 228 24 2.4 M0 0 L0 -63 L14.7 -49.7 L24.5 -73.5 L35.7 -68.6 L25.9 -45.5 L45.5 -45.5 Z plain
+flat white 14 228 25 2.4 M4.2 -9.8 L4.2 -53.6 L16.5 -42.7 L26.6 -66.5 L30.5 -64.8 L20.7 -41.3 L35.7 -41.3 Z plain
+move bob 3 1.7
+from -128 0 0
+then 1.1 0 0 0
+then 1.4 -114 -120 0
+then 2.1 -114 -88 0
+then 2.3 -78 -120 0
+then 2.8 -78 -66 0
+then 3 -42 -120 0
+then 3.6 -42 -42 0
+then 4 62 -78 0
+then 4.8 84 -96 0
+again
+label top {1}
+go hand -114 -88 0
+go hand 84 -96 0
+done
+label top {1}
+go hand 104 -112 0
+
+scene note
+draw записать в память
+use notebook 0 0 0 250 0 tilt 58 0 0
+use quill as pen -30 70 60 210 0 tilt 0 0 -30
+move slide 42 1.3
+move hop 6 0.35
+done
+go pen 60 -30 10
+
+scene recall
+draw вспомнить
+use shelf 0 0 -50 270 0
+use openbook 0 30 80 210 0 tilt 50 0 0
+move bob 8 2
+done
+go openbook 0 14 24
+big {big}
+
+scene forget
+draw забыть
+use notebook -30 0 0 230 0 tilt 58 0 0
+use dart as page -30 80 70 150 70
+move bob 7 1.3
+done
+go page 170 130 -160 0 0 10
+
+# ВРЕМЯ
+
+scene remind
+draw напоминание
+use clock -64 0 -20 240 0
+go clock.hour 0 0 0 0 0 {hour}
+go clock.minute 0 0 0 0 0 {minute}
+use calendar as page 86 0 24 176 0
+label page {all}
+use bell 12 0 76 84 0
+from 0 26 0 0 0 16
+big {big}
+again
+go clock.hour 0 0 0 0 0 {hour}
+go clock.minute 0 0 0 0 0 {minute}
+go bell 0 26 0 0 0 16
+label page {all}
+big {big}
+done
+go clock.hour 0 0 0 0 0 {hour}
+go clock.minute 0 0 0 0 0 {minute}
+go bell 0 0 0
+label page {all}
+big {big}
+
+scene timer
+draw таймер
+use hourglass 0 0 0 250 0
+from 125 62 0 0 0 90
+big {big}
+done
+go hourglass 0 0 0
+big {big}
+fail
+go hourglass 120 96 0 0 0 106
+
+scene untimer
+draw отмена таймера
+use hourglass 0 0 0 250 0
+done
+go hourglass 60 0 0 0 22 -90
+
+scene timers
+draw что поставлено
+use clock -60 0 -20 210 0
+use hourglass 92 0 40 160 0
+done
+big {big}
+
+scene wait
+draw ждать и следить
+use owl -50 0 0 220 20
+use telescope 76 0 60 190 40
+move turn 14 5
+label telescope {1}
+done
+go telescope 0 12 0
+
+scene undo
+draw время назад
+use clock 0 0 0 270 0
+move sway 1.6 1.2
+done
+go clock.minute 0 0 0 0 0 360
+go clock.hour 0 0 0 0 0 30
+label clock {1}
+
+# САЙТЫ
+
+scene site
+next page on-site
+draw открыть сайт
+use globe 0 0 0 270 0
+move turn 26 5
+label globe {1}
+done
+label globe
+drop globe
+more
+use pane as page 0 0 0 290 0
+from 0 0 -90 0 -40 0
+then 0.9 0 0 0
+label page {1}
+
+# Страница та же, а на ней уже другое: она переворачивается.
+scene on-site
+go page 0 0 0 0 360 0
+done
+label page {1}
+fail
+go page 0 0 0 0 0 16
+
+scene search
+next page on-search
+draw поиск в сети
+use globe -34 0 -20 250 0
+move turn 26 5
+use magnifier as lens 60 50 70 150 0
+move slide 36 2.6
+move bob 22 3.4 0.3
+label lens {1}
+done
+drop lens
+drop globe
+more
+use pane as a -40 34 -40 190 0
+from 40 30 -80 0 -30 0
+then 0.9 0 0 0
+use pane as b 0 0 0 190 0
+from 0 30 -80 0 -30 0
+then 1 0 0 0
+use pane as page 40 -34 40 190 0
+from -40 30 -80 0 -30 0
+then 1.1 0 0 0
+label page {1}
+
+scene on-search
+use magnifier as lens 64 50 90 150 0
+move slide 44 2.6
+move bob 26 3.4 0.3
+label lens {1}
+done
+drop lens
+label page {1}
+
+scene read
+next page on-read
+draw прочитать страницу
+use sheet as page -30 0 -20 290 0
+use glasses 20 90 90 170 0
+move slide 26 1.8
+move bob 40 5
+done
+go glasses 0 60 0
+
+scene on-read
+use glasses 30 90 110 170 0
+move slide 26 1.8
+move bob 40 5
+done
+go glasses 0 60 0
+
+scene tabs
+draw вкладки
+use pane as a -46 64 -60 210 0
+use pane as b 0 32 -10 210 0
+use pane as c 46 0 40 210 0
+label c {1}
+done
+go c 260 -40 60 0 0 -30
+big {big}
+
+scene untabs
+draw вернуть вкладки
+use pane as a -46 64 -60 210 0
+use pane as b 0 32 -10 210 0
+done
+more
+use pane as c 46 0 40 210 0
+from 260 -40 60 0 0 -30
+then 1 0 0 0
+label c {1}
+big {big}
+
+scene tab
+draw другая вкладка
+use pane as a -40 50 -50 230 0
+use pane as b 30 0 40 230 0
+from 60 64 -130
+label b {1}
+again
+label b {1}
+go b 60 64 -130
+done
+go b 0 0 0
+
+scene back
+draw вернуться назад
+use pane as b -44 56 -50 220 0
+use pane as a 34 0 30 220 0
+done
+go a 250 0 30 0 -40 0 x0
+go b 44 -50 70
+
+scene scroll
+draw прокрутка
+use monitor 0 0 -20 310 0
+use sheet as page 10 84 14 122 0
+again
+go page 0 0 0
+done
+go page 0 46 0
+fail
+go page 0 0 0 0 0 16
+
+# ПРОГРАММЫ И ОКНА
+
+scene app
+draw открыть программу
+?icon use icon as pane 0 24 0 230 0
+?icon move turn 14 5
+!icon use pane 0 14 0 320 0
+from 0 -50 -150 -70 0 0
+then 0.9 0 0 0
+label pane {1}
+done
+?icon go pane 0 0 30
+fail
+go pane 0 0 0 -80 0 0
+
+scene close
+draw закрыть окно
+?icon use icon as pane 0 24 0 230 0
+?icon move turn 14 5
+!icon use pane 0 14 0 310 0
+label pane {1}
+done
+label pane
+go pane 0 104 -60 0 0 0 x0
+fail
+go pane 0 0 0 0 0 5
+go pane 0 0 0
+
+scene less
+draw свернуть окно
+use monitor 0 0 -20 310 0
+use pane as win 0 88 14 200 0
+label win {1}
+?icon use icon as mark 0 100 30 88 0
+?icon move turn 14 5
+done
+label win
+go win 0 -20 0 0 0 0 x0
+?icon go mark 0 -32 0 0 0 0 x0
+fail
+go win 0 -8 0 0 0 16
+
+scene more
+draw развернуть окно
+use monitor 0 0 -20 310 0
+use pane as win 0 122 6 130 0
+label win {1}
+?icon use icon as mark 0 130 24 58 0
+?icon move turn 14 5
+done
+go win 4 -50 0 0 0 0 x2.1
+?icon go mark 4 -34 0 0 0 0 x2.1
+fail
+go win 0 -8 0 0 0 16
+
+scene screen
+draw окно на другой экран
+use monitor as one -92 0 -10 170 10
+use monitor as two 92 0 -10 170 -10
+use pane as win -92 62 26 118 10
+label win {1}
+done
+go win 92 40 40 0 -10 0
+go win 184 0 0 0 -20 0
+fail
+go win 0 0 0 0 0 6
+
+scene left
+draw окно на левую половину
+use monitor 0 0 -20 310 0
+use pane as win 0 112 8 150 0
+label win {1}
+done
+go win -62 0 0
+fail
+go win 0 -8 0 0 0 16
+
+scene right
+draw окно на правую половину
+use monitor 0 0 -20 310 0
+use pane as win 0 112 8 150 0
+label win {1}
+done
+go win 62 0 0
+fail
+go win 0 -8 0 0 0 16
+
+scene desktop
+draw свернуть всё
+use pane as a -70 60 -50 190 0
+use pane as b 70 40 -10 190 0
+use pane as c 0 0 40 190 0
+done
+go a 70 -60 0 0 0 0 x0
+go b -70 -40 0 0 0 0 x0
+go c 0 0 0 0 0 0 x0
+
+scene raise
+draw вернуть окна
+use pane as a -70 60 -50 190 0
+from 70 -60 0 -80 0 0
+then 0.8 0 0 0
+use pane as b 70 40 -10 190 0
+from -70 -40 0 -80 0 0
+then 1 0 0 0
+use pane as c 0 0 40 190 0
+from 0 0 0 -80 0 0
+then 1.2 0 0 0
+
+scene press
+next page on-press
+draw нажать кнопку
+use pane 0 0 -20 310 0
+use button 0 52 20 160 0
+label button {1}
+use pointer as hand 64 40 60 84 0
+again
+label button {1}
+go button 0 0 0
+go hand 0 0 0
+done
+go hand -30 20 0
+go button 0 0 -12
+fail
+go hand 60 -20 0
+
+scene on-press
+use button 0 52 30 160 0
+label button {1}
+use pointer as hand 64 40 70 84 0
+done
+go hand -30 20 0
+go button 0 0 -12
+fail
+go hand 60 -20 0
+
+scene type
+draw перо набирает
+part file 0 0 0
+box white 0 128 0 196 252 5 3
+box dark -34 226 3 96 11 2 1
+box mid 0 190 3 164 7 1.6 .6 plain
+box mid 0 158 3 164 7 1.6 .6 plain
+part foot on file 0 62 3
+box light 0 94 3 164 7 1.6 .6 plain
+box light 0 62 3 164 7 1.6 .6 plain
+box light 0 30 3 164 7 1.6 .6 plain
+label foot {1}
+part three on file -82 126 3
+box mid 0 126 3 164 7 1.6 .6 plain
+from 0 0 -1.5 0 0.9 0
+then 0.9 0 0 0
+use quill as pen -78 124 10 230 0 tilt 0 0 -30
+move hop 5 0.32
+move nod 3 0.41
+from 0 0 0
+then 0.9 164 0 0
+again
+label foot {1}
+more
+part four on file -82 94 4
+box mid 0 94 4 164 7 1.6 .6 plain
+from 0 0 -1.5 0 0.9 0
+then 1 0 0 -1.5 0 0.9 0
+then 2 0 0 0
+go pen 0 -32 0
+go pen 164 -32 0
+done
+label foot {1}
+light all
+
+scene paint
+draw рисует
+part easel 0 0 0
+rod warm -96 0 8 -30 252 -14 5.4 4
+rod warm 96 0 8 30 252 -14 5.4 4
+rod warm 0 0 -86 0 236 -18 5.4 4
+box warm 0 44 18 250 9 26 3
+part canvas on easel 0 49 14
+box white 0 140 13 240 182 7 3
+part sky on canvas -114 0 0
+box #cfe6ee 0 184 17.6 228 82 1.4 1 plain
+from 0 0 -3 0 5 0
+then 1.6 0 0 0
+part hills on canvas -114 0 0
+flat mid 0 56 19.4 1.4 M-114 0 L-114 78 C-78 122 -34 112 0 84 C30 108 74 124 114 82 L114 0 Z plain
+from 0 0 -5 0 5 0
+then 1.8 0 0 -5 0 5 0
+then 3.2 0 0 0
+part sun on canvas 0 0 0
+ball #f0b43c 62 198 19.4 17 17 1.8 plain
+from 0 0 -11
+then 3.5 0 0 -11
+then 4.2 0 0 0
+part field on canvas -114 0 0
+flat #8fc59a 0 56 21.400 1.4 M-114 0 L-114 40 C-60 62 -10 60 30 44 C60 34 90 38 114 50 L114 0 Z plain
+from 0 0 -7 0 5 0
+then 4.4 0 0 -7 0 5 0
+then 5.6 0 0 0
+part house on canvas 0 0 0
+box white -46 110 23.4 48 36 1.6 1 plain
+flat accent -46 127 24.4 1.6 M-31 0 L0 27 L31 0 Z plain
+box dark -46 102 25.2 11 20 1.6 1 plain
+from 0 0 -17
+then 5.9 0 0 -17
+then 6.6 0 0 0
+part brush -100 210 30
+cone accent -100 204 30 1.2 4.8 17 tilt 0 0 -36
+rod sand -90.300 217.400 30 -84.400 225.500 30 4.8 4.2
+rod dark -84.400 225.500 30 -46 278 42 4.2 2.4
+move slide 13 0.8
+move bob 9 0.5
+from 0 0 1
+then 1.6 196 -8 1
+then 1.9 2 -78 1
+then 3.2 196 -86 1
+then 3.6 162 -12 1
+then 4.3 162 -14 1
+then 4.6 4 -132 1
+then 5.6 194 -128 1
+then 6 50 -92 1
+then 9 60 -104 1
+then 12 164 -112 1
+then 15 20 -40 1
+done
+light all
+
+scene see
+draw разглядеть экран
+use monitor 0 0 -20 310 0
+use magnifier as lens 24 70 74 150 0
+move slide 50 2.8
+move bob 24 3.6 0.3
+done
+go lens 44 -60 20
+
+scene key
+draw клавиша
+use keycap 0 30 0 240 0 tilt 42 0 0
+label keycap {1}
+part base 0 0 0
+box deep 0 6 -21 300 16 300 10 tilt 42 0 0
+again
+label keycap {1}
+go keycap 0 0 0
+done
+go keycap 0 -18 -16
+
+# НАСТРОЙКИ
+
+scene volume
+draw громкость
+use speaker 0 0 0 240 0
+waves sound accent 0 90 60 150
+big {big}
+
+scene hush
+draw без звука
+use speaker 0 0 0 240 0
+waves sound mid 0 90 60 150
+done
+drop sound
+go speaker 0 0 0 0 0 -6
+
+scene night
+draw тёмная тема
+use sun 0 40 0 240 0
+done
+drop sun
+more
+use moon -20 40 0 220 0
+move sway 4 3
+use star as one 92 190 -30 56 0
+move pulse 0.1 1.6
+use star as two 128 96 -30 36 0
+move pulse 0.12 2.1 0.4
+fail
+go sun 0 0 0 -64 0 0
+
+scene day
+draw светлая тема
+use moon 0 40 0 220 0
+done
+drop moon
+more
+use sun 0 40 0 240 0
+move breathe 0.04 2.4
+fail
+go moon 0 0 0 -64 0 0
+
+scene bright
+draw яркость
+use sun 0 40 0 230 0
+move breathe 0.05 2
+big {big}
+fail
+go sun 0 0 0 -64 0 0
+
+scene letters
+draw размер букв
+use openbook 0 0 0 260 0 tilt 40 0 0
+use glasses 0 70 90 190 0
+move bob 8 2
+big {big}
+
+scene mouse
+draw мышь
+use pcmouse 0 -40 0 340 0 tilt 66 0 0
+move slide 40 1.4
+big {big}
+
+scene pointer
+draw курсор
+use pointer -40 250 0 250 0
+move slide 20 1.8
+move bob 12 2.3
+big {big}
+
+scene wifi
+draw интернет по воздуху
+use router 0 0 0 230 0
+waves air accent 0 130 0 150
+
+scene unwifi
+draw без интернета
+use router 0 0 0 230 0
+waves air mid 0 130 0 150
+done
+drop air
+go router 0 0 0 0 0 -5
+
+scene blue
+draw наушники на связи
+use headphones 0 0 0 220 0
+waves air accent 0 110 0 150
+
+scene unblue
+draw связь выключена
+use headphones 0 0 0 220 0
+waves air mid 0 110 0 150
+done
+drop air
+go headphones 0 0 0 0 0 -8
+
+scene picture
+draw новые обои
+use monitor 0 0 -20 320 0
+done
+more
+use photo 0 98 14 200 0
+from 0 40 110 0 0 20
+then 0.9 0 0 0
+
+# КОМПЬЮТЕР
+
+scene settings
+draw настройки
+use wrench 40 20 50 230 0 tilt 0 0 -30
+move sway 7 1.4
+use gear -50 0 0 190 0
+fail
+go wrench 30 -20 0 0 0 -50
+
+scene load
+draw что грузит компьютер
+use chip 0 20 0 240 -18 tilt 38 0 0
+use thermometer 128 0 60 210 0
+big {big}
+
+scene empty
+draw очистить корзину
+use bin 0 0 0 230 0
+move nod 2 2
+done
+go bin -90 104 0 0 0 -112
+go bin.paper 0 110 0 0 0 0 x0
+
+scene lock
+draw заблокировать
+use lock 0 0 0 250 0
+open lock 100
+done
+open lock 0
+
+scene sleep
+draw спящий режим
+use cat sleep 0 0 0 260 62
+use moon 60 130 -60 100 0
+move sway 4 3
+
+scene off
+draw выключить
+use candle 0 0 0 260 0
+done
+drop candle.flame
+
+scene again
+draw перезагрузка
+use rocket 0 0 0 250 0
+move push 3 0.2
+done
+go rocket 0 340 0
+
+scene self
+draw вместе с Windows
+use robot wave 0 0 0 250 0

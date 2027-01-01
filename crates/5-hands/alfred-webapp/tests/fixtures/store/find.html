@@ -1,0 +1,5 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Поиск. Дом и свет</title></head><body><nav><a href="index.html">Главная</a> <a href="lamps.html">Лампы</a> <a href="chairs.html">Стулья</a> <a href="help.html">Помощь покупателю</a> <a href="cart.html?add-to-cart=1">Корзина</a> <a href="logout">Выйти</a> <a href="https://evil.example/">Партнёр</a></nav><form action="find.html" role="search"><input type="search" name="q" placeholder="Поиск"></form><main><h1>Найдено</h1><ul id="r"></ul></main><script>
+const all=[['Лампа «Север» синяя','lamp-blue.html'],['Лампа «Север» белая','lamp-white.html'],['Стул «Дуб»','chairs.html']];
+const q=(new URLSearchParams(location.search).get('q')||'').toLowerCase().split(' ').filter(Boolean);
+for(const [t,h] of all)if(q.some(w=>t.toLowerCase().includes(w.slice(0,4)))){const l=document.createElement('li'),a=document.createElement('a');a.href=h;a.textContent=t;l.append(a);document.getElementById('r').append(l);}
+</script></body></html>

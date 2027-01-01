@@ -1,0 +1,206 @@
+{
+ "app": "word",
+ "name": "Word",
+ "exes": [
+  "winword.exe"
+ ],
+ "aliases": [
+  "word",
+  "ворд",
+  "ворде",
+  "microsoft word"
+ ],
+ "source": "стандартные сочетания Office; не сверены с официальной таблицей",
+ "commands": [
+  {
+   "id": "save",
+   "phrases": [
+    "сохрани",
+    "сохранить",
+    "сохрани файл",
+    "сохрани документ",
+    "save",
+    "save file"
+   ],
+   "steps": [
+    "key:ctrl+s"
+   ],
+   "menu": "Save",
+   "unverified": true
+  },
+  {
+   "id": "undo",
+   "phrases": [
+    "отмени",
+    "отмена",
+    "отмени действие",
+    "undo"
+   ],
+   "steps": [
+    "key:ctrl+z"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "redo",
+   "phrases": [
+    "повтори действие",
+    "верни отмену",
+    "redo"
+   ],
+   "steps": [
+    "key:ctrl+y"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "find",
+   "phrases": [
+    "поиск",
+    "открой поиск",
+    "поиск в файле",
+    "find in file",
+    "find"
+   ],
+   "steps": [
+    "key:ctrl+f"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "replace",
+   "phrases": [
+    "замени",
+    "открой замену",
+    "найди и замени",
+    "replace"
+   ],
+   "steps": [
+    "key:ctrl+h"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "new_file",
+   "phrases": [
+    "новый файл",
+    "создай файл",
+    "new file"
+   ],
+   "steps": [
+    "key:ctrl+n"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "open_file",
+   "phrases": [
+    "открой файл",
+    "открыть файл",
+    "open file"
+   ],
+   "steps": [
+    "key:ctrl+o"
+   ],
+   "dialog": true,
+   "unverified": true
+  },
+  {
+   "id": "select_all",
+   "phrases": [
+    "выдели все",
+    "выделить все",
+    "select all"
+   ],
+   "steps": [
+    "key:ctrl+a"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "copy",
+   "phrases": [
+    "скопируй",
+    "копировать",
+    "copy"
+   ],
+   "steps": [
+    "key:ctrl+c"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "paste",
+   "phrases": [
+    "вставь",
+    "вставить",
+    "paste"
+   ],
+   "steps": [
+    "key:ctrl+v"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "cut",
+   "phrases": [
+    "вырежи",
+    "вырезать",
+    "cut"
+   ],
+   "steps": [
+    "key:ctrl+x"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "bold",
+   "phrases": [
+    "жирный",
+    "сделай жирным",
+    "bold"
+   ],
+   "steps": [
+    "key:ctrl+b"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "italic",
+   "phrases": [
+    "курсив",
+    "сделай курсивом",
+    "italic"
+   ],
+   "steps": [
+    "key:ctrl+i"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "underline",
+   "phrases": [
+    "подчеркни",
+    "подчёркнутый",
+    "underline"
+   ],
+   "steps": [
+    "key:ctrl+u"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "print_dialog",
+   "phrases": [
+    "открой печать",
+    "печать",
+    "print"
+   ],
+   "steps": [
+    "key:ctrl+p"
+   ],
+   "dialog": true,
+   "unverified": true
+  }
+ ]
+}

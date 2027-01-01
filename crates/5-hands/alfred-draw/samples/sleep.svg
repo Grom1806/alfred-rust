@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Segoe UI, Inter, Arial, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1230"/><stop offset="1" stop-color="#2a1f55"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c8cff"/><stop offset="1" stop-color="#c58bff"/></linearGradient><radialGradient id="h"><stop offset="0" stop-color="#8f7bff" stop-opacity="0.35"/><stop offset="1" stop-color="#8f7bff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><circle cx="1380" cy="120" r="420" fill="url(#h)"/>
+<text x="80" y="120" font-size="68" font-weight="700" fill="#ffffff">Сон: что происходит ночью</text>
+<text x="80" y="170" font-size="28" fill="#aeb4e8">Четыре стадии, повторяющиеся 4–6 раз за ночь, и пять простых привычек</text>
+<path d="M1452 70 a52 52 0 1 0 56 78 a44 44 0 0 1 -56 -78 Z" fill="#ffe7a8"/>
+<rect x="73.0" y="222.0" width="359" height="187.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="75.5" y="219.5" width="354" height="184.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="78.0" y="217.0" width="349" height="182.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="80" y="215" width="345" height="180" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="108" y="243" width="52" height="6" rx="3" fill="#8ea2ff"/><text x="108" y="325" font-size="64" font-weight="700" fill="#8ea2ff">7–9</text><text x="108" y="366" font-size="22" fill="#d5d8f5">часов нужно взрослому</text>
+<rect x="438.0" y="222.0" width="359" height="187.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="440.5" y="219.5" width="354" height="184.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="443.0" y="217.0" width="349" height="182.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="445" y="215" width="345" height="180" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="473" y="243" width="52" height="6" rx="3" fill="#c58bff"/><text x="473" y="325" font-size="64" font-weight="700" fill="#c58bff">90 мин</text><text x="473" y="366" font-size="22" fill="#d5d8f5">длится один цикл сна</text>
+<rect x="803.0" y="222.0" width="359" height="187.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="805.5" y="219.5" width="354" height="184.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="808.0" y="217.0" width="349" height="182.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="810" y="215" width="345" height="180" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="838" y="243" width="52" height="6" rx="3" fill="#ff9ec4"/><text x="838" y="325" font-size="64" font-weight="700" fill="#ff9ec4">20–25%</text><text x="838" y="366" font-size="22" fill="#d5d8f5">ночи занимает быстрый сон</text>
+<rect x="1168.0" y="222.0" width="359" height="187.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="1170.5" y="219.5" width="354" height="184.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="1173.0" y="217.0" width="349" height="182.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="1175" y="215" width="345" height="180" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="1203" y="243" width="52" height="6" rx="3" fill="#7fe0d0"/><text x="1203" y="325" font-size="64" font-weight="700" fill="#7fe0d0">18 °C</text><text x="1203" y="366" font-size="22" fill="#d5d8f5">комфортная температура</text>
+<rect x="73.0" y="442.0" width="954" height="487.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="75.5" y="439.5" width="949" height="484.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="78.0" y="437.0" width="944" height="482.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="80" y="435" width="940" height="480" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="120" y="495" font-size="32" font-weight="600" fill="#fff">Гипнограмма одной ночи</text>
+<line x1="300" y1="560" x2="980" y2="560" stroke="#ffffff" stroke-opacity="0.1"/><text x="120" y="567" font-size="20" fill="#aeb4e8">Бодрствование</text>
+<line x1="300" y1="630" x2="980" y2="630" stroke="#ffffff" stroke-opacity="0.1"/><text x="120" y="637" font-size="20" fill="#aeb4e8">Быстрый сон</text>
+<line x1="300" y1="720" x2="980" y2="720" stroke="#ffffff" stroke-opacity="0.1"/><text x="120" y="727" font-size="20" fill="#aeb4e8">Лёгкий сон</text>
+<line x1="300" y1="810" x2="980" y2="810" stroke="#ffffff" stroke-opacity="0.1"/><text x="120" y="817" font-size="20" fill="#aeb4e8">Глубокий сон</text>
+<path d="M300 560 C314 560 314 720 328 720 L330 720 C344 720 344 810 358 810 L375 810 C389 810 389 720 403 720 L435 720 C449 720 449 630 463 630 L475 630 C489 630 489 720 503 720 L515 720 C529 720 529 810 543 810 L550 810 C564 810 564 720 578 720 L605 720 C619 720 619 630 633 630 L635 630 C649 630 649 720 663 720 L680 720 C694 720 694 810 708 810 L720 810 C734 810 734 720 748 720 L755 720 C769 720 769 630 783 630 L790 630 C804 630 804 720 818 720 L860 720 C874 720 874 630 888 630 L900 630 C914 630 914 560 928 560 L945 560 C959 560 959 560 973 560 L980 560" fill="none" stroke="url(#a)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="875" font-size="20" text-anchor="middle" fill="#8b91c4">23:00</text>
+<text x="470" y="875" font-size="20" text-anchor="middle" fill="#8b91c4">01:00</text>
+<text x="640" y="875" font-size="20" text-anchor="middle" fill="#8b91c4">03:00</text>
+<text x="810" y="875" font-size="20" text-anchor="middle" fill="#8b91c4">05:00</text>
+<text x="955" y="875" font-size="20" text-anchor="middle" fill="#8b91c4">07:00</text>
+<rect x="1048.0" y="442.0" width="479" height="487.0" rx="28" fill="#05061a" opacity="0.08"/>
+<rect x="1050.5" y="439.5" width="474" height="484.5" rx="28" fill="#05061a" opacity="0.1"/>
+<rect x="1053.0" y="437.0" width="469" height="482.0" rx="28" fill="#05061a" opacity="0.14"/>
+<rect x="1055" y="435" width="465" height="480" rx="24" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="1095" y="495" font-size="32" font-weight="600" fill="#fff">Как спать лучше</text>
+<circle cx="1120" cy="559" r="25" fill="#8ea2ff" fill-opacity="0.2"/><text x="1120" y="567" font-size="22" font-weight="700" text-anchor="middle" fill="#8ea2ff">1</text><text x="1165" y="555" font-size="24" font-weight="600" fill="#fff">Один и тот же режим</text><text x="1165" y="583" font-size="19" fill="#aeb4e8">даже в выходные</text>
+<circle cx="1120" cy="631" r="25" fill="#c58bff" fill-opacity="0.2"/><text x="1120" y="639" font-size="22" font-weight="700" text-anchor="middle" fill="#c58bff">2</text><text x="1165" y="627" font-size="24" font-weight="600" fill="#fff">Без экранов за час</text><text x="1165" y="655" font-size="19" fill="#aeb4e8">свет мешает мелатонину</text>
+<circle cx="1120" cy="703" r="25" fill="#ff9ec4" fill-opacity="0.2"/><text x="1120" y="711" font-size="22" font-weight="700" text-anchor="middle" fill="#ff9ec4">3</text><text x="1165" y="699" font-size="24" font-weight="600" fill="#fff">Кофе до 14:00</text><text x="1165" y="727" font-size="19" fill="#aeb4e8">действует до 8 часов</text>
+<circle cx="1120" cy="775" r="25" fill="#7fe0d0" fill-opacity="0.2"/><text x="1120" y="783" font-size="22" font-weight="700" text-anchor="middle" fill="#7fe0d0">4</text><text x="1165" y="771" font-size="24" font-weight="600" fill="#fff">Темно и прохладно</text><text x="1165" y="799" font-size="19" fill="#aeb4e8">шторы и проветривание</text>
+<circle cx="1120" cy="847" r="25" fill="#ffd27a" fill-opacity="0.2"/><text x="1120" y="855" font-size="22" font-weight="700" text-anchor="middle" fill="#ffd27a">5</text><text x="1165" y="843" font-size="24" font-weight="600" fill="#fff">Утренний свет</text><text x="1165" y="871" font-size="19" fill="#aeb4e8">настраивает часы тела</text>
+<text x="80" y="965" font-size="18" fill="#8b91c4">Ориентировочные значения для здоровых взрослых</text></svg>

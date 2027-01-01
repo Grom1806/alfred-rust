@@ -1,0 +1,16 @@
+[package]
+name = "alfred-pocket"
+description = "Карман: данные хозяина и коды входа. Мозг видит метку, значение уходит только в поле."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-app-maps.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

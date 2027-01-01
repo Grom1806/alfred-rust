@@ -1,0 +1,3 @@
+browser chrome
+site http://127.0.0.1:8102/
+form add product | Product name=Лампа | Price=15 | save

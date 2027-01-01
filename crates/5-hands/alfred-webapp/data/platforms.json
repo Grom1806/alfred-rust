@@ -1,0 +1,35 @@
+[
+  {"id":"wordpress","label":"WordPress","admin":["/wp-admin/"],"signals":[
+    {"gen":"wordpress"},{"link":"api.w.org"},{"script":"/wp-includes/"},{"script":"/wp-content/"},{"body":"wp-admin"},{"body":"wp-core-ui"}],
+   "avoid":["_wpnonce","action=trash","action=delete","action=logout","wp-login.php"]},
+  {"id":"woocommerce","label":"WooCommerce","admin":["/wp-admin/admin.php?page=wc-admin"],"signals":[
+    {"body":"woocommerce"},{"script":"/woocommerce/"},{"global":"wc_add_to_cart_params"}],
+   "avoid":["_wpnonce","add-to-cart=","remove_item"]},
+  {"id":"shopify","label":"Shopify","admin":["/admin"],"signals":[
+    {"global":"Shopify"},{"script":"cdn.shopify.com"},{"gen":"shopify"},{"host":"myshopify.com"},{"host":"admin.shopify.com"}],
+   "avoid":["/logout","/checkout","/cart/add","/account/logout"]},
+  {"id":"wix","label":"Wix","admin":[],"signals":[
+    {"gen":"wix"},{"script":"static.parastorage.com"},{"script":"static.wixstatic.com"}],"avoid":[]},
+  {"id":"squarespace","label":"Squarespace","admin":["/config"],"signals":[
+    {"gen":"squarespace"},{"script":"static1.squarespace.com"},{"global":"Squarespace"}],"avoid":[]},
+  {"id":"webflow","label":"Webflow","admin":[],"signals":[
+    {"gen":"webflow"},{"attr":"data-wf-site"},{"script":"website-files.com"}],"avoid":[]},
+  {"id":"tilda","label":"Tilda","admin":[],"signals":[
+    {"script":"tildacdn.com"},{"attr":"data-tilda-project-id"},{"global":"tildaForm"}],"avoid":[]},
+  {"id":"joomla","label":"Joomla","admin":["/administrator/"],"signals":[
+    {"gen":"joomla"},{"script":"/media/system/js/"},{"global":"Joomla"}],"avoid":["task=logout","task=delete",".trash"]},
+  {"id":"drupal","label":"Drupal","admin":["/admin/content"],"signals":[
+    {"gen":"drupal"},{"global":"Drupal"},{"script":"/sites/default/files/"},{"attr":"data-drupal-selector"}],"avoid":["/user/logout","/delete"]},
+  {"id":"prestashop","label":"PrestaShop","admin":[],"signals":[
+    {"gen":"prestashop"},{"global":"prestashop"},{"script":"/themes/core.js"}],"avoid":[]},
+  {"id":"magento","label":"Magento","admin":["/admin"],"signals":[
+    {"script":"/static/version"},{"global":"requirejs"},{"body":"adminhtml"}],"avoid":["/logout","/delete/"]},
+  {"id":"ghost","label":"Ghost","admin":["/ghost/"],"signals":[
+    {"gen":"ghost"},{"script":"/ghost/"}],"avoid":["/signout"]},
+  {"id":"bitrix","label":"1C-Bitrix","admin":["/bitrix/admin/"],"signals":[
+    {"global":"BX"},{"script":"/bitrix/"}],"avoid":["logout=yes","action=delete"]},
+  {"id":"opencart","label":"OpenCart","admin":["/admin/"],"signals":[
+    {"script":"catalog/view/"},{"body":"opencart"}],"avoid":["route=common/logout"]},
+  {"id":"tilda-zero","label":"Craft or Strapi style admin","admin":["/admin"],"signals":[
+    {"gen":"craft cms"},{"gen":"strapi"}],"avoid":["logout"]}
+]

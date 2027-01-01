@@ -1,0 +1,15 @@
+[package]
+name = "alfred-desktop"
+description = "Граница рабочего стола: интерфейс Desktop, ошибки и поддельный стол для тестов."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

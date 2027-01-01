@@ -1,0 +1,83 @@
+{
+ "app": "powerpoint",
+ "name": "PowerPoint",
+ "exes": [
+  "powerpnt.exe"
+ ],
+ "aliases": [
+  "powerpoint",
+  "пауэрпоинт",
+  "пауэрпоинте",
+  "поверпоинт",
+  "поверпоинте"
+ ],
+ "extends": "generic",
+ "source": "стандартные сочетания Office; не сверены с официальной таблицей",
+ "commands": [
+  {
+   "id": "start_show",
+   "phrases": [
+    "запусти показ",
+    "начни показ",
+    "запусти показ слайдов",
+    "начни показ слайдов",
+    "запусти презентацию",
+    "начни презентацию",
+    "start slide show"
+   ],
+   "steps": [
+    "key:f5"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "start_show_here",
+   "phrases": [
+    "запусти показ отсюда",
+    "запусти показ с этого слайда",
+    "начни показ с этого слайда"
+   ],
+   "steps": [
+    "key:shift+f5"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "end_show",
+   "phrases": [
+    "закончи показ",
+    "останови показ",
+    "заверши показ",
+    "end slide show"
+   ],
+   "steps": [
+    "key:escape"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "next_slide",
+   "phrases": [
+    "следующий слайд",
+    "дальше слайд",
+    "next slide"
+   ],
+   "steps": [
+    "key:pagedown"
+   ],
+   "unverified": true
+  },
+  {
+   "id": "previous_slide",
+   "phrases": [
+    "предыдущий слайд",
+    "прошлый слайд",
+    "previous slide"
+   ],
+   "steps": [
+    "key:pageup"
+   ],
+   "unverified": true
+  }
+ ]
+}

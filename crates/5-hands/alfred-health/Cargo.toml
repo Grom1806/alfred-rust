@@ -1,0 +1,17 @@
+[package]
+name = "alfred-health"
+description = "Здоровье ПК: осмотр Windows только чтением с доказательствами и сторож по событиям журнала. Без unsafe, без админа."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-env.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

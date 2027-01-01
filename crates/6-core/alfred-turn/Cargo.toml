@@ -1,0 +1,38 @@
+[package]
+name = "alfred-turn"
+description = "Ход целиком: фраза → намерение → защита → исполнитель → ответ и события. Ранний старт по частичной речи."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain.workspace = true
+alfred-policy.workspace = true
+alfred-intent.workspace = true
+alfred-fuzzy.workspace = true
+alfred-plan.workspace = true
+alfred-exec.workspace = true
+alfred-desktop.workspace = true
+alfred-app-maps.workspace = true
+alfred-knowledge.workspace = true
+alfred-app-commands.workspace = true
+alfred-plan-cache.workspace = true
+alfred-methods.workspace = true
+alfred-pages.workspace = true
+alfred-pocket.workspace = true
+alfred-memory.workspace = true
+alfred-claude = { workspace = true, optional = true }
+serde_json.workspace = true
+
+[features]
+default = ["brain"]
+# Адаптер потока мозга (`BrainChunks`); без него ядро хода не тянет крейт мозга.
+brain = ["dep:alfred-claude"]
+
+[dev-dependencies]
+alfred-system.workspace = true
+
+[lints]
+workspace = true

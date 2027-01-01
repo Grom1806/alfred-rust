@@ -1,0 +1,22 @@
+[package]
+name = "alfred-papers"
+description = "Документы с диска: текст Word, Excel, PowerPoint и обычных текстовых файлов. Файлы только читаются."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# MIT. Таблицы xlsx, xls, xlsb и ods; zip и quick-xml те же, что нужны ей самой.
+calamine = "0.40"
+encoding_rs = "0.8"
+# BSD-2-Clause. Дата съёмки из JPEG, HEIC, PNG и WebP.
+kamadak-exif = "0.6"
+quick-xml = "0.42"
+serde.workspace = true
+thiserror.workspace = true
+zip = { version = "9.1", default-features = false, features = ["deflate"] }
+
+[lints]
+workspace = true

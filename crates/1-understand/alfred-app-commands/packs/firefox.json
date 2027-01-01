@@ -1,0 +1,29 @@
+{
+ "app": "firefox",
+ "name": "Firefox",
+ "exes": [
+  "firefox.exe"
+ ],
+ "aliases": [
+  "firefox",
+  "файрфокс",
+  "файрфоксе",
+  "mozilla firefox"
+ ],
+ "extends": "browser",
+ "source": "https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly",
+ "commands": [
+  {
+   "id": "incognito",
+   "phrases": [
+    "открой инкогнито",
+    "режим инкогнито",
+    "incognito window"
+   ],
+   "steps": [
+    "key:ctrl+shift+p"
+   ],
+   "unverified": true
+  }
+ ]
+}

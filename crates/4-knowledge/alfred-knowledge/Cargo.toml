@@ -1,0 +1,17 @@
+[package]
+name = "alfred-knowledge"
+description = "Банк знаний: всё выученное в одном файле и мгновенный поиск по словам."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-app-maps.workspace = true
+alfred-domain.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+
+[lints]
+workspace = true

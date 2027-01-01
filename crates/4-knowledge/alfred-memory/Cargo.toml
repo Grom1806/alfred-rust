@@ -1,0 +1,20 @@
+[package]
+name = "alfred-memory"
+description = "Память Альфреда: факты о хозяине и журнал бесед на диске (JSONL), поиск BM25 по-русски, приватность по доверию к модели."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfred-domain = { workspace = true }
+alfred-fuzzy = { workspace = true }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+
+[lints]
+workspace = true

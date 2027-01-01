@@ -1,0 +1,93 @@
+# Что Chrome дописывает к имени вкладки для чтения вслух, на трёх языках: место страницы в скобках, звёздочка любые слова.
+# Взято из его перевода (chromium, generated_resources, IDS_TAB_AX_*) 25.12.2026.
+# en
+{} - Camera and microphone recording
+{} - Microphone recording
+{} - Camera recording
+{} - Tab content shared
+{} - Video playing in picture-in-picture mode
+{} - Audio playing
+{} - Agent is working on this tab
+{} - Agent needs your input
+{} - Agent finished working on this tab
+{} - Audio muted
+{} - Bluetooth device connected
+{} - Bluetooth scan active
+{} - USB device connected
+{} - HID device connected
+{} - Serial port connected
+{} - Network error
+{} - Crashed
+{} - Desktop content shared
+{} - VR presenting to headset
+{} - You're sharing this tab with AI Mode
+{} - Left view
+{} - Right view
+{} - Top view
+{} - Bottom view
+{} - Part of unnamed group
+{} - Part of group *
+{} - Pinned
+{} - Permission requested, press F6 to respond
+{} - Inactive tab
+{} - * freed up
+{} - Memory usage - *
+{} - High memory usage - *
+# ru
+{}, включена запись с камеры и микрофона
+{}, включена запись с микрофона
+{}, включена запись с камеры
+{}: доступ к содержимому вкладки открыт
+{}: видео воспроизводится в режиме "Картинка в картинке"
+{}: воспроизводится аудио
+{}: звук отключен
+{}: подключено устройство Bluetooth
+"{}" – сканирование устройств Bluetooth включено
+{}: подключено USB-устройство
+{} – подключено HID-устройство
+К вкладке "{}" подключен последовательный порт
+{}: ошибка сети
+{}: произошел сбой
+{}: доступ к содержимому рабочего стола открыт
+VR-контент с вкладки "{}" сейчас транслируется на очки
+{}: левое окно
+{}: правое окно
+{}: верхнее окно
+{}: нижнее окно
+"{}" – элемент группы без названия
+"{}" – элемент группы "*"
+Вкладка "{}" закреплена
+{} – требуется разрешение. Нажмите F6, чтобы ответить.
+Вкладка "{}" неактивна
+{} – освобождено *
+Вкладка "{}" использует * памяти
+Вкладка "{}" использует много памяти: *
+# de
+{} – Kamera und Mikrofon zeichnen auf
+{} – Mikrofon zeichnet auf
+{} – Kamera zeichnet auf
+{} – Tabinhalte geteilt
+{} – Video wird im Bild-im-Bild-Modus abgespielt
+{} – Audiowiedergabe
+{} – stummgeschaltet
+{} – Bluetooth-Gerät verbunden
+{} – Bluetooth-Suche läuft
+{} – USB-Gerät verbunden
+{} – HID-Gerät verbunden
+{}: serielle Schnittstelle verbunden
+{} – Netzwerkfehler
+{} – abgestürzt
+{} – Desktopinhalte geteilt
+{} – VR wird auf Headset abgespielt
+{} – Ansicht links
+{} – Ansicht rechts
+{} – Draufsicht
+{} – Ansicht von unten
+{} – Teil einer unbenannten Gruppe
+{} – Teil der Gruppe *
+{} – angepinnt
+{} – Berechtigung angefordert. Drücke „F6“, um zu reagieren.
+{} – Inaktiver Tab
+{} – * freigegeben
+{} – Arbeitsspeichernutzung – *
+{} – Hohe Arbeitsspeichernutzung – *

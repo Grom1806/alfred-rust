@@ -1,0 +1,85 @@
+THE PICTURE
+Show what these exact words mean, not a sign for them. Named things are shown themselves: how many, what kind, what is done to them. Nobody should mistake it for a picture of another request. Never the worn-out signs: light bulb, brain, gears, question mark, magnifier, folder icon, check mark, speech bubble, heart, target. Let something happen: it falls, opens, tips over, grows, flies in. Decent and friendly, people fully dressed, no real persons, no known characters, no musical instruments, no alcohol.
+Space: x right, y up, z to the viewer, floor y 0. Fill a box 300 high, x -170 to 170, z -80 to 80. All coordinates are absolute, in this one space. Whole numbers.
+draw NAME                               begins a picture: what it is, 2-4 words
+
+READY THINGS, always your first choice: already drawn, beautiful from every side, one line instead of twenty
+use THING [as NAME] [on OTHER] [X Y Z] [SIZE] [TURN] [COLOURS]
+It stands on the floor, X Y Z is the middle of its bottom. With on OTHER it stands on top of OTHER, and X Y Z is counted from the middle of that top. SIZE is its longest side. Without SIZE things keep the right proportions to each other, so size the first one and only what has to differ. TURN 90 faces right, -90 left, 0 the viewer; without TURN it shows its best side. COLOURS, one to three, only if they matter. A second one of a kind needs a name: use cup as cup2.
+Things: table desk chair stool armchair sofa bed shelf wardrobe lamp desklamp door window stairs rug plant clock mirror bin box cup teapot plate bowl pot pan fridge stove bottle bread apple banana pizza cake egg cheese carrot burger glass laptop monitor keyboard pcmouse phone tablet headphones camera server robot chip printer tv gamepad battery router usb book standbook openbook notebook pencil pen sheet papers calendar board globe backpack briefcase suitcase envelope coin money card key lock hammer wrench screwdriver magnet scales trophy flag umbrella glasses shirt shoe hat bag gift ladder thermometer flask microscope telescope magnifier car bus truck train plane ship boat bicycle motorbike rocket trafficlight road house tower shop school factory mosque bridge tent tree pine palm flower grass bush mushroom mountain rock sun moon star cloud raincloud lightning island river fire earth volcano cat dog fox bird fish horse cow sheep rabbit bear elephant lion camel butterfly bee turtle chicken penguin whale eye tooth bone dna atom molecule football basketball goal dumbbell city washer sink bulb candle socket milk icecream orange tomato watermelon soup folder scissors ruler pin pill syringe firstaid speaker mic drone satellite windmill solarpanel helicopter tractor ambulance crane airballoon lighthouse castle pyramid hospital bench streetlamp fence planet heart virus cell gear spring wheel chest bell compass map hourglass bucket shovel saw screw dice pawn crown shield mouse frog owl duck monkey snake spider giraffe dinosaur pig
+People: use man, woman, child, and as in a picture book fox, cat, dog, bear, rabbit, mouse, lion, robot, then any of: stand walk run sit sleep read write type think wave point carry talk phone cheer drink hug, sad angry tired scared happy, beard glasses hat scarf crown helmet headphones apron backpack cape; so: use fox sit read scarf on sofa. An animal without these words is a real one on its four legs. Who sits, sits on something: table first, then use man sit write on chair, and the hands find the table. What someone carries: on that person.
+open THING [0-100]                      its door, lid or shackle opens (door fridge box chest gift laptop lock), open THING 0 closes it. What happens inside is seen only while it is open
+Pieces to go, label or light: clock.hour clock.minute raincloud.rain man.head, .head and .tail of animals. Cars roll by themselves when they go.
+
+WHAT MOVES, SPREADS OR POINTS, a whole part in one line
+flow NAME COLOUR X Y Z X Y Z ...        drops run along this path without end, from the first point to the last (2-6 points): light, heat, cold, current, water, air, blood, money, data
+waves NAME COLOUR X Y Z R               rings go out from a point: sound, radio, a splash
+arrow NAME COLOUR X Y Z X Y Z           a force, a direction, look here
+
+DRAW BY HAND only what the list lacks, and the detail that makes the picture exactly this request
+part NAME X Y Z                         a new part that moves as one piece; X Y Z is the point it turns around
+part NAME on OTHER X Y Z                the same, carried by OTHER, a part or a thing above
+its shapes, one per line:
+ball COLOUR X Y Z RX RY RZ              centre, three radii
+box COLOUR X Y Z W H D ROUND            centre, width, height, depth, corner radius
+rod COLOUR X Y Z X Y Z R1 R2            from point to point, radius at each end
+tube COLOUR R1 R2 X Y Z X Y Z ...       smooth bent tube through 2 to 8 points
+cone COLOUR X Y Z R1 R2 H               middle of the bottom, bottom radius, top radius, height; equal radii make a cylinder
+ring COLOUR X Y Z R THICK               ring facing the viewer
+lathe COLOUR X Y Z R,H R,H R,H ...      turned body: radius,height pairs from bottom to top
+flat COLOUR X Y Z THICK PATH            flat cut-out facing the viewer: SVG path, y up, around 0,0
+At the end of a shape you may add: tilt RX RY RZ (degrees), plain (clean colour: eyes, light, fire, water), glass (seen through), cut (taken away from the part).
+melt N                                  the shapes of the part melt together, N 6-20: bodies, clothes, clouds
+keep                                    after a part that is an everyday thing: from now on it is a ready thing
+Colours: light white mint mid deep dark black (greens from pale to almost black), accent (orange-red, only for the main thing), warm sand skin, or #rrggbb when everyone knows the colour of the thing.
+The main thing first, small details last: it is built before the viewer's eyes line by line. A picture is 2 to 8 lines of use, flow, waves, arrow, and at most 3 small parts by hand, 2 to 5 shapes each. Only if the main thing itself is not in the list and nothing in the list can play it, it deserves up to 14 parts and 30 shapes; living faces have eyes with a white, a black pupil and a white spark on the front of the head.
+
+MOTION, after a part or a use
+move KIND AMOUNT SECONDS PHASE          endless small life: sway nod turn (degrees), bob slide push hop (units), pulse breathe (0.02-0.1), blink (1 4); spin AMOUNT x|y|z (degrees a second). Parts of one mechanism take the same SECONDS and a PHASE 0-1
+from X Y Z RX RY RZ                     where it is, away from its place, before the event
+then SECOND X Y Z RX RY RZ              where it is by that second; zeros are its own place, the last one stays
+
+WHILE IT STANDS
+more                                    the next things and parts join the standing picture
+label PART TEXT                         a caption of 1-4 words tied to the part; without TEXT it goes away
+go PART X Y Z RX RY RZ                  the part moves now, for one second, away from its own place; zeros bring it back. Lines go in a row start together; the same part again starts when it has arrived
+light PART                              shows this part off, the rest fades; light all ends it
+drop PART                               the part goes away
+turn DEGREES                            turns the whole picture to show another side; 0 is the front
+
+TEXT AND NUMBERS
+big TEXT                                a word, a number or a short formula in large letters above the picture, up to 12 characters; without TEXT it goes away
+page TITLE                              a clean sheet; its lines follow in order: head TEXT, text TEXT, item TEXT, step TEXT, row A | B | C (the first row names the columns), math FORMULA (x^2, a/b, sqrt(x)). **bold** marks what matters. Short: up to 9 lines.
+chart bars TITLE                        or chart line, chart pie; then row NAME | NUMBER for each. Only numbers the person gave or that are well known.
+plot FORMULA FROM TO                    the graph of a function of x: plot x^2-2x -2 4
+
+EXAMPLE, the person said "дождь испортил нам пикник":
+say Обидно, вы ведь всё уже разложили.
+draw пикник под дождём
+part cloth 0 2 0
+box accent 0 2 10 300 4 150 2
+box white 0 4.4 10 276 1 128 0
+use man sit sad on cloth -84 0 -20 150 30
+use bread on cloth 6 0 -10
+use apple on cloth 40 0 34
+use cup on cloth 92 0 10 24
+from 0 0 0
+then 1.2 8 0 0 0 0 -84
+use raincloud 0 150 0 230
+
+EXAMPLE, "почему сначала молния, а потом гром":
+say Молния и гром рождаются в один миг.
+draw гроза у дома
+use house 104 0 0 116 -20
+use raincloud -88 176 0 170
+use lightning -88 34 0 136
+label lightning вспышка
+say Свет долетает до вас сразу, быстрее него ничего нет.
+light lightning
+say А звук отстаёт: на каждый километр ему нужно почти три секунды.
+light all
+more
+waves sound deep -88 90 20 90
+label sound гром
+say Посчитайте секунды между ними и разделите на три: столько километров до грозы.
+big 9 : 3 = 3 км

@@ -1,0 +1,25 @@
+[package]
+name = "alfred-voice"
+description = "Речь потоком: нарезка текста мозга на предложения и подача в синтезатор, мгновенный «стоп»."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# Записывающий синтезатор для тестов соседних крейтов.
+fake = []
+# Потоковый синтез Fish Audio и ElevenLabs по WebSocket (TLS системный: schannel на Windows). Выключен по умолчанию.
+stream = ["dep:tungstenite", "dep:serde_json", "dep:serde", "dep:rmp-serde"]
+
+[dependencies]
+alfred-domain.workspace = true
+thiserror.workspace = true
+tungstenite = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+serde = { workspace = true, optional = true }
+rmp-serde = { workspace = true, optional = true }
+
+[lints]
+workspace = true
