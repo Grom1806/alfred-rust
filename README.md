@@ -101,8 +101,35 @@ See [SECURITY.md](SECURITY.md) for reporting security issues.
 
 We welcome reproducible bug reports, small well-tested improvements and documentation from new contributors. Describe the OS, affected crate and expected vs observed behaviour. Prefer the simulated desktop and synthetic fixtures for tests. See [CONTRIBUTING.md](CONTRIBUTING.md) and [coding rules](docs/CODING-RULES.md).
 
+## The next frontier: Alfred OS & Workshop
+
+Alfred is being developed with a longer-term ambition: an assistant that can grow its own capabilities instead of remaining a fixed collection of commands.
+
+### Alfred OS
+
+A dedicated operating-system experience built around Alfred. The vision is to make the assistant a first-class part of the system, with native access to applications, files, services and devices through explicit permission boundaries. A local-first architecture would let routine tasks work independently of cloud AI, while stronger models could be connected when necessary. The first step is to explore a lightweight system foundation and a dedicated Alfred shell; a standalone kernel is not a commitment at this stage.
+
+### Alfred Workshop
+
+An extensibility layer intended to turn compatible open-source projects into Alfred tools. Instead of manually coding every integration, the proposed pipeline is:
+
+```mermaid
+flowchart LR
+    R[GitHub repository] --> S[Inspect source and license]
+    S --> B[Build and test in isolation]
+    B --> A[Generate tool adapter]
+    A --> V[Verify capabilities and permissions]
+    V --> T[Register as Alfred tool]
+```
+
+For example, a compatible PDF utility or image-processing project could become a new capability that Alfred invokes through a stable interface. Workshop would inspect dependencies, respect licenses, run builds and tests in an isolated environment, define inputs and outputs, and register only verified tools with explicit permissions. Private repositories would require authorized access. Compatibility depends on the project; arbitrary repositories are not assumed safe or immediately usable.
+
+Both Alfred OS and Workshop are **roadmap concepts**, not released functionality. Their goal is to make Alfred progressively more capable while preserving local control, auditability and reliable execution.
+
 ## Roadmap
 
+- [ ] Alfred OS: dedicated assistant-first operating environment
+- [ ] Alfred Workshop: verified tool integrations from compatible repositories
 - [ ] Reproducible, clean Windows installation and real-device validation
 - [ ] Verified learning across unseen tasks and after restart
 - [ ] Public, reproducible comparison benchmarks (correctness, latency, model calls)
