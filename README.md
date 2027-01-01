@@ -51,6 +51,8 @@ cargo run --locked -p alfred-cli -- --selftest
 cargo test --locked --workspace
 ```
 
+**Release validation (Linux x86-64, Rust 1.100.1):** CLI build succeeded; 35/35 smoke checks passed. The workspace run passed 3,647 tests, with 15 ignored and one fixture-permission failure. After restoring executable permissions, that exact test passed on rerun (3,648 passing tests total across both runs). Real Windows desktop and voice are not validated by these results.
+
 The `--real` flag enables real Windows desktop operations. Use a disposable test environment, review the permission model and enable only the integrations you intend to use. Optional models and third-party services may require separate accounts, installation or payment. Do not copy a personal configuration or real credentials into this repository.
 
 ## Architecture
